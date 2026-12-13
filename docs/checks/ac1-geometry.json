@@ -1,0 +1,246 @@
+{
+  "pdfs": {
+    "p1-scheme-a.pdf": [
+      {
+        "page": 1,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 15,
+          "cmyk_stroke": 2,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      },
+      {
+        "page": 2,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 15,
+          "cmyk_stroke": 2,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      }
+    ],
+    "p1-scheme-b.pdf": [
+      {
+        "page": 1,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 12,
+          "cmyk_stroke": 1,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      },
+      {
+        "page": 2,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 16,
+          "cmyk_stroke": 1,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      }
+    ],
+    "p2-scheme-a.pdf": [
+      {
+        "page": 1,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 15,
+          "cmyk_stroke": 2,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      },
+      {
+        "page": 2,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 15,
+          "cmyk_stroke": 2,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      }
+    ],
+    "p2-scheme-b.pdf": [
+      {
+        "page": 1,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 12,
+          "cmyk_stroke": 1,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      },
+      {
+        "page": 2,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 16,
+          "cmyk_stroke": 1,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      }
+    ],
+    "stress-scheme-a.pdf": [
+      {
+        "page": 1,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 15,
+          "cmyk_stroke": 2,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      },
+      {
+        "page": 2,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 15,
+          "cmyk_stroke": 2,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      }
+    ],
+    "stress-scheme-b.pdf": [
+      {
+        "page": 1,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 12,
+          "cmyk_stroke": 1,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      },
+      {
+        "page": 2,
+        "media_mm": [
+          94.0,
+          58.0
+        ],
+        "trim_mm": [
+          90.0,
+          54.0
+        ],
+        "rotate": 0,
+        "ink": {
+          "cmyk_fill": 16,
+          "cmyk_stroke": 1,
+          "rgb": 0,
+          "grey": 0
+        },
+        "raster_images": 0
+      }
+    ]
+  },
+  "pages": 12,
+  "problems": []
+}

@@ -1,0 +1,170 @@
+{
+  "page_mm": [
+    94.0,
+    58.0
+  ],
+  "trim_mm": 90.0,
+  "bleed_mm": 2.0,
+  "safe_mm": 4.0,
+  "min_font_pt": 6.0,
+  "colour_space": "DeviceCMYK",
+  "properties": 15,
+  "fields": {
+    "wordmark": {
+      "label": "Latin lockup",
+      "max_chars": 16,
+      "nominal_pt": 6.4,
+      "min_pt": 6.4,
+      "max_lines": 1,
+      "font": "latin",
+      "tracking": 1.9,
+      "fit": "shrink-then-track"
+    },
+    "brand_zh": {
+      "label": "Chinese lockup",
+      "max_chars": 8,
+      "nominal_pt": 6.4,
+      "min_pt": 6.0,
+      "max_lines": 1,
+      "font": "han",
+      "tracking": 0.0
+    },
+    "name_zh": {
+      "label": "Name (Chinese)",
+      "max_chars": 4,
+      "nominal_pt": 15.0,
+      "min_pt": 10.0,
+      "max_lines": 1,
+      "font": "han",
+      "tracking": 0.4
+    },
+    "name_en": {
+      "label": "Name (English)",
+      "max_chars": 24,
+      "nominal_pt": 13.5,
+      "min_pt": 10.8,
+      "max_lines": 2,
+      "font": "latin",
+      "tracking": 0.2,
+      "fit": "shrink-then-wrap"
+    },
+    "title_zh": {
+      "label": "Title (Chinese)",
+      "max_chars": 48,
+      "nominal_pt": 8.4,
+      "min_pt": 6.0,
+      "max_lines": 2,
+      "font": "han",
+      "tracking": 0.2
+    },
+    "date_line": {
+      "label": "Issue date",
+      "max_chars": 24,
+      "nominal_pt": 6.0,
+      "min_pt": 6.0,
+      "max_lines": 1,
+      "font": "latin",
+      "tracking": 0.1
+    },
+    "title_en": {
+      "label": "Title (English)",
+      "max_chars": 64,
+      "nominal_pt": 8.0,
+      "min_pt": 6.0,
+      "max_lines": 1,
+      "font": "latin",
+      "tracking": 0.1,
+      "fit": "shrink-then-wrap"
+    },
+    "dept_zh": {
+      "label": "Department (Chinese)",
+      "max_chars": 24,
+      "nominal_pt": 7.0,
+      "min_pt": 6.0,
+      "max_lines": 3,
+      "font": "han",
+      "tracking": 0.2
+    },
+    "dept_en": {
+      "label": "Department (English)",
+      "max_chars": 48,
+      "nominal_pt": 7.0,
+      "min_pt": 6.0,
+      "max_lines": 3,
+      "font": "latin",
+      "tracking": 0.1,
+      "fit": "shrink-then-wrap"
+    },
+    "mobile": {
+      "label": "Mobile",
+      "max_chars": 20,
+      "nominal_pt": 6.8,
+      "min_pt": 6.0,
+      "max_lines": 1,
+      "font": "latin",
+      "tracking": 0.1
+    },
+    "landline": {
+      "label": "Landline",
+      "max_chars": 20,
+      "nominal_pt": 6.8,
+      "min_pt": 6.0,
+      "max_lines": 1,
+      "font": "latin",
+      "tracking": 0.1
+    },
+    "email": {
+      "label": "Email",
+      "max_chars": 40,
+      "nominal_pt": 6.8,
+      "min_pt": 6.0,
+      "max_lines": 1,
+      "font": "latin",
+      "tracking": 0.0,
+      "fit": "shrink-then-track"
+    },
+    "address_zh": {
+      "label": "Address (Chinese)",
+      "max_chars": 40,
+      "nominal_pt": 6.8,
+      "min_pt": 6.0,
+      "max_lines": 2,
+      "font": "han",
+      "tracking": 0.0
+    },
+    "address_en": {
+      "label": "Address (English)",
+      "max_chars": 80,
+      "nominal_pt": 6.6,
+      "min_pt": 6.0,
+      "max_lines": 2,
+      "font": "latin",
+      "tracking": 0.0,
+      "fit": "shrink-then-wrap"
+    },
+    "tagline": {
+      "label": "Tagline",
+      "max_chars": 30,
+      "nominal_pt": 6.2,
+      "min_pt": 6.0,
+      "max_lines": 1,
+      "font": "han",
+      "tracking": 0.6
+    }
+  },
+  "schemes": {
+    "scheme-a": {
+      "name": "Scheme A",
+      "description": "Front: Chinese contact block. Back: English contact block. Accent bar bleeds on the outer edge."
+    },
+    "scheme-b": {
+      "name": "Scheme B",
+      "description": "Front: large horizontal lockup. Back: Chinese and English information in two columns."
+    }
+  },
+  "samples": [
+    "p1",
+    "p2",
+    "stress"
+  ]
+}

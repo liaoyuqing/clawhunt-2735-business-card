@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "wordmark": "MEMBER SPACE",
+    "brand_zh": "会员空间",
+    "tagline": "连接产业资源",
+    "note": "Every person, telephone number, e-mail address, street address, company name and QR destination below is invented for layout testing and does not identify any real person or organisation."
+  },
+  "fields": [
+    "wordmark",
+    "brand_zh",
+    "name_zh",
+    "name_en",
+    "title_zh",
+    "title_en",
+    "dept_zh",
+    "dept_en",
+    "mobile",
+    "landline",
+    "email",
+    "address_zh",
+    "address_en",
+    "tagline"
+  ],
+  "people": [
+    {
+      "id": "p1",
+      "role": "typical",
+      "display_name": "林知远",
+      "values": {
+        "wordmark": "MEMBER SPACE",
+        "brand_zh": "会员空间",
+        "name_zh": "林知远",
+        "name_en": "Zhiyuan L. Marlowe",
+        "title_zh": "产业资源对接 平台运营总监",
+        "title_en": "Director, Platform Operations",
+        "dept_zh": "会员拓展部",
+        "dept_en": "Membership Development",
+        "mobile": "+86 138 0000 0000",
+        "landline": "+86 21 0000 0000",
+        "email": "ziyuan.lin@example.com",
+        "address_zh": "上海市浦东新区示例路 100 号 A 座 18 层",
+        "address_en": "Tower A, 18F, 100 Example Road, Pudong, Shanghai",
+        "tagline": "连接产业资源",
+        "date_line": "2031.04",
+      "name_en_wd": "Zhiyuan L. Marlowe",
+        "card_url": "https://card.example.com/p1"
+      }
+    },
+    {
+      "id": "p2",
+      "role": "typical",
+      "display_name": "欧阳若溪",
+      "values": {
+        "wordmark": "MEMBER SPACE",
+        "brand_zh": "会员空间",
+        "name_zh": "欧阳若溪",
+        "name_en": "Ruoxi Ouyang",
+        "title_zh": "招商运营 高级经理",
+        "title_en": "Senior Manager, Investment Promotion",
+        "dept_zh": "招商业务部",
+        "dept_en": "Investment Promotion",
+        "mobile": "+86 139 0000 0000",
+        "landline": "+86 21 0000 0001",
+        "email": "ruoxi.ouyang@example.invalid",
+        "address_zh": "上海市徐汇区样例大道 8 号 B 座 26 层",
+        "address_en": "Tower B, 26F, 8 Sample Avenue, Xuhui, Shanghai",
+        "tagline": "连接产业资源",
+        "date_line": "2031.04",
+      "name_en_wd": "Ruoxi Ouyang",
+        "card_url": "https://card.example.com/p2"
+      }
+    },
+    {
+      "id": "stress",
+      "role": "stress",
+      "display_name": "欧阳若溪（极限）",
+      "note": "Longest value allowed for every text property, printed to prove wrapping and the 6 pt floor inside the safe area.",
+      "values": {
+        "wordmark": "MEMBER SPACE LTD",
+        "brand_zh": "会员空间品牌中",
+        "name_zh": "欧阳若溪",
+        "name_en": "Wingspan Industrial Co.",
+        "title_zh": "产业资源对接与平台运营总监（战略合作与跨境招商方向）",
+        "title_en": "Director Of Platform Operations And Strategy",
+        "dept_zh": "会员拓展部（跨境招商与产业协同方向）",
+        "dept_en": "Membership Development And Partnerships",
+        "mobile": "+86 138 0000 0000 09",
+        "landline": "+86 21 0000 0000 09",
+        "email": "ruoxi.ouyang.partnerships@example.com",
+        "address_zh": "上海市浦东新区示例路 100 号 A 座 18 层 1801 室",
+        "address_en": "Tower A, 18F, Room 1801, 100 Example Road, Pudong, Shanghai",
+        "tagline": "连接产业资源与商业机会",
+        "date_line": "2031.04 Rev A",
+        "name_en_wd": "Wingspan Industrial Co.",
+        "card_url": "https://card.example.com/stress"
+      }
+    }
+  ]
+}

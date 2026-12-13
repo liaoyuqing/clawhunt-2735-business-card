@@ -1,0 +1,232 @@
+{
+  "min_properties": 7,
+  "fields": [
+    "wordmark",
+    "brand_zh",
+    "name_zh",
+    "name_en",
+    "title_zh",
+    "date_line",
+    "title_en",
+    "dept_zh",
+    "dept_en",
+    "mobile",
+    "landline",
+    "email",
+    "address_zh",
+    "address_en",
+    "tagline"
+  ],
+  "svg": {
+    "scheme-a-back-p1.svg": {
+      "text_elements": 10,
+      "fields": 10,
+      "per_field": {
+        "wordmark": 1,
+        "tagline": 1,
+        "name_en": 1,
+        "title_en": 1,
+        "dept_en": 1,
+        "mobile": 1,
+        "landline": 1,
+        "email": 1,
+        "address_en": 1,
+        "date_line": 1
+      }
+    },
+    "scheme-a-back-p2.svg": {
+      "text_elements": 10,
+      "fields": 10,
+      "per_field": {
+        "wordmark": 1,
+        "tagline": 1,
+        "name_en": 1,
+        "title_en": 1,
+        "dept_en": 1,
+        "mobile": 1,
+        "landline": 1,
+        "email": 1,
+        "address_en": 1,
+        "date_line": 1
+      }
+    },
+    "scheme-a-back-stress.svg": {
+      "text_elements": 10,
+      "fields": 10,
+      "per_field": {
+        "wordmark": 1,
+        "tagline": 1,
+        "name_en": 1,
+        "title_en": 1,
+        "dept_en": 1,
+        "mobile": 1,
+        "landline": 1,
+        "email": 1,
+        "address_en": 1,
+        "date_line": 1
+      }
+    },
+    "scheme-a-front-p1.svg": {
+      "text_elements": 10,
+      "fields": 10,
+      "per_field": {
+        "wordmark": 1,
+        "brand_zh": 1,
+        "name_zh": 1,
+        "title_zh": 1,
+        "dept_zh": 1,
+        "mobile": 1,
+        "landline": 1,
+        "email": 1,
+        "address_zh": 1,
+        "tagline": 1
+      }
+    },
+    "scheme-a-front-p2.svg": {
+      "text_elements": 10,
+      "fields": 10,
+      "per_field": {
+        "wordmark": 1,
+        "brand_zh": 1,
+        "name_zh": 1,
+        "title_zh": 1,
+        "dept_zh": 1,
+        "mobile": 1,
+        "landline": 1,
+        "email": 1,
+        "address_zh": 1,
+        "tagline": 1
+      }
+    },
+    "scheme-a-front-stress.svg": {
+      "text_elements": 11,
+      "fields": 10,
+      "per_field": {
+        "wordmark": 1,
+        "brand_zh": 1,
+        "name_zh": 1,
+        "title_zh": 2,
+        "dept_zh": 1,
+        "mobile": 1,
+        "landline": 1,
+        "email": 1,
+        "address_zh": 1,
+        "tagline": 1
+      }
+    },
+    "scheme-b-back-p1.svg": {
+      "text_elements": 11,
+      "fields": 11,
+      "per_field": {
+        "name_zh": 1,
+        "name_en": 1,
+        "title_zh": 1,
+        "title_en": 1,
+        "dept_zh": 1,
+        "dept_en": 1,
+        "email": 1,
+        "address_zh": 1,
+        "tagline": 1,
+        "mobile": 1,
+        "landline": 1
+      }
+    },
+    "scheme-b-back-p2.svg": {
+      "text_elements": 11,
+      "fields": 11,
+      "per_field": {
+        "name_zh": 1,
+        "name_en": 1,
+        "title_zh": 1,
+        "title_en": 1,
+        "dept_zh": 1,
+        "dept_en": 1,
+        "email": 1,
+        "address_zh": 1,
+        "tagline": 1,
+        "mobile": 1,
+        "landline": 1
+      }
+    },
+    "scheme-b-back-stress.svg": {
+      "text_elements": 12,
+      "fields": 11,
+      "per_field": {
+        "name_zh": 1,
+        "name_en": 1,
+        "title_zh": 2,
+        "title_en": 1,
+        "dept_zh": 1,
+        "dept_en": 1,
+        "email": 1,
+        "address_zh": 1,
+        "tagline": 1,
+        "mobile": 1,
+        "landline": 1
+      }
+    },
+    "scheme-b-front-p1.svg": {
+      "text_elements": 7,
+      "fields": 7,
+      "per_field": {
+        "wordmark": 1,
+        "brand_zh": 1,
+        "tagline": 1,
+        "name_zh": 1,
+        "name_en": 1,
+        "title_zh": 1,
+        "dept_zh": 1
+      }
+    },
+    "scheme-b-front-p2.svg": {
+      "text_elements": 7,
+      "fields": 7,
+      "per_field": {
+        "wordmark": 1,
+        "brand_zh": 1,
+        "tagline": 1,
+        "name_zh": 1,
+        "name_en": 1,
+        "title_zh": 1,
+        "dept_zh": 1
+      }
+    },
+    "scheme-b-front-stress.svg": {
+      "text_elements": 7,
+      "fields": 7,
+      "per_field": {
+        "wordmark": 1,
+        "brand_zh": 1,
+        "tagline": 1,
+        "name_zh": 1,
+        "name_en": 1,
+        "title_zh": 1,
+        "dept_zh": 1
+      }
+    }
+  },
+  "docx": {
+    "card_styles": [
+      "Card Wordmark",
+      "Card Brand Zh",
+      "Card Name Zh",
+      "Card Name En",
+      "Card Title Zh",
+      "Card Date Line",
+      "Card Title En",
+      "Card Dept Zh",
+      "Card Dept En",
+      "Card Mobile",
+      "Card Landline",
+      "Card Email",
+      "Card Address Zh",
+      "Card Address En",
+      "Card Tagline"
+    ],
+    "style_count": 15,
+    "filled_paragraphs": 0,
+    "fields_with_content": 0
+  },
+  "spec_properties": 15,
+  "problems": []
+}

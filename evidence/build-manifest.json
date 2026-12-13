@@ -1,0 +1,48 @@
+{
+  "page_mm": [
+    94.0,
+    58.0
+  ],
+  "print_files": [
+    "p1-scheme-a.pdf",
+    "p1-scheme-b.pdf",
+    "p2-scheme-a.pdf",
+    "p2-scheme-b.pdf",
+    "stress-scheme-a.pdf",
+    "stress-scheme-b.pdf"
+  ],
+  "svg_files": [
+    "scheme-a-back-p1.svg",
+    "scheme-a-back-p2.svg",
+    "scheme-a-back-stress.svg",
+    "scheme-a-front-p1.svg",
+    "scheme-a-front-p2.svg",
+    "scheme-a-front-stress.svg",
+    "scheme-b-back-p1.svg",
+    "scheme-b-back-p2.svg",
+    "scheme-b-back-stress.svg",
+    "scheme-b-front-p1.svg",
+    "scheme-b-front-p2.svg",
+    "scheme-b-front-stress.svg"
+  ],
+  "summary": [
+    {
+      "person": "p1",
+      "role": "typical",
+      "text_boxes_placed": 38,
+      "cards": 4
+    },
+    {
+      "person": "p2",
+      "role": "typical",
+      "text_boxes_placed": 38,
+      "cards": 4
+    },
+    {
+      "person": "stress",
+      "role": "stress",
+      "text_boxes_placed": 38,
+      "cards": 8
+    }
+  ]
+}

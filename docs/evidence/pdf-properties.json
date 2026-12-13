@@ -1,0 +1,146 @@
+[
+  {
+    "file": "p1-scheme-a.pdf",
+    "pages": 2,
+    "media_mm": [
+      94.0,
+      58.0
+    ],
+    "media_pt": [
+      266.46,
+      164.41
+    ],
+    "trim_mm": [
+      90.0,
+      54.0
+    ],
+    "bleed_mm": [
+      94.0,
+      58.0
+    ],
+    "pdf_version": "PDF 1.4",
+    "colorspace": "DeviceCMYK",
+    "resolution_dpi": 300,
+    "bytes": 59836
+  },
+  {
+    "file": "p1-scheme-b.pdf",
+    "pages": 2,
+    "media_mm": [
+      94.0,
+      58.0
+    ],
+    "media_pt": [
+      266.46,
+      164.41
+    ],
+    "trim_mm": [
+      90.0,
+      54.0
+    ],
+    "bleed_mm": [
+      94.0,
+      58.0
+    ],
+    "pdf_version": "PDF 1.4",
+    "colorspace": "DeviceCMYK",
+    "resolution_dpi": 300,
+    "bytes": 60331
+  },
+  {
+    "file": "p2-scheme-a.pdf",
+    "pages": 2,
+    "media_mm": [
+      94.0,
+      58.0
+    ],
+    "media_pt": [
+      266.46,
+      164.41
+    ],
+    "trim_mm": [
+      90.0,
+      54.0
+    ],
+    "bleed_mm": [
+      94.0,
+      58.0
+    ],
+    "pdf_version": "PDF 1.4",
+    "colorspace": "DeviceCMYK",
+    "resolution_dpi": 300,
+    "bytes": 60184
+  },
+  {
+    "file": "p2-scheme-b.pdf",
+    "pages": 2,
+    "media_mm": [
+      94.0,
+      58.0
+    ],
+    "media_pt": [
+      266.46,
+      164.41
+    ],
+    "trim_mm": [
+      90.0,
+      54.0
+    ],
+    "bleed_mm": [
+      94.0,
+      58.0
+    ],
+    "pdf_version": "PDF 1.4",
+    "colorspace": "DeviceCMYK",
+    "resolution_dpi": 300,
+    "bytes": 60883
+  },
+  {
+    "file": "stress-scheme-a.pdf",
+    "pages": 2,
+    "media_mm": [
+      94.0,
+      58.0
+    ],
+    "media_pt": [
+      266.46,
+      164.41
+    ],
+    "trim_mm": [
+      90.0,
+      54.0
+    ],
+    "bleed_mm": [
+      94.0,
+      58.0
+    ],
+    "pdf_version": "PDF 1.4",
+    "colorspace": "DeviceCMYK",
+    "resolution_dpi": 300,
+    "bytes": 63706
+  },
+  {
+    "file": "stress-scheme-b.pdf",
+    "pages": 2,
+    "media_mm": [
+      94.0,
+      58.0
+    ],
+    "media_pt": [
+      266.46,
+      164.41
+    ],
+    "trim_mm": [
+      90.0,
+      54.0
+    ],
+    "bleed_mm": [
+      94.0,
+      58.0
+    ],
+    "pdf_version": "PDF 1.4",
+    "colorspace": "DeviceCMYK",
+    "resolution_dpi": 300,
+    "bytes": 65991
+  }
+]

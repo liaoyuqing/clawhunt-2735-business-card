@@ -1,0 +1,159 @@
+{
+  "safe_area_mm": [
+    6.0,
+    6.0,
+    86.0,
+    50.0
+  ],
+  "trim_mm": [
+    2.0,
+    2.0,
+    92.0,
+    56.0
+  ],
+  "min_font_pt": 6.0,
+  "unit": "micrometres from the page bottom-left corner",
+  "files": [
+    {
+      "file": "p1-scheme-a.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text_runs": 10,
+          "characters": 123,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        },
+        {
+          "page": 2,
+          "text_runs": 10,
+          "characters": 197,
+          "smallest_pt": 6.0,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        }
+      ]
+    },
+    {
+      "file": "p1-scheme-b.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text_runs": 7,
+          "characters": 61,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        },
+        {
+          "page": 2,
+          "text_runs": 11,
+          "characters": 176,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        }
+      ]
+    },
+    {
+      "file": "p2-scheme-a.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text_runs": 10,
+          "characters": 124,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        },
+        {
+          "page": 2,
+          "text_runs": 10,
+          "characters": 200,
+          "smallest_pt": 6.0,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        }
+      ]
+    },
+    {
+      "file": "p2-scheme-b.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text_runs": 7,
+          "characters": 52,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        },
+        {
+          "page": 2,
+          "text_runs": 11,
+          "characters": 176,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        }
+      ]
+    },
+    {
+      "file": "stress-scheme-a.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text_runs": 11,
+          "characters": 190,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        },
+        {
+          "page": 2,
+          "text_runs": 10,
+          "characters": 281,
+          "smallest_pt": 6.0,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        }
+      ]
+    },
+    {
+      "file": "stress-scheme-b.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text_runs": 7,
+          "characters": 105,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        },
+        {
+          "page": 2,
+          "text_runs": 12,
+          "characters": 273,
+          "smallest_pt": 6.2,
+          "outside_safe": 0,
+          "off_trim_ink_runs": 0,
+          "samples": []
+        }
+      ]
+    }
+  ],
+  "pages": 12,
+  "stress_pages": 4,
+  "problems": []
+}

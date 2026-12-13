@@ -1,0 +1,14 @@
+Print PDF page properties (exported from the renderer, verified with PyMuPDF)
+
+file                   pages     media (mm)      trim (mm)    bleed (mm)       page (pt)  colour
+------------------------------------------------------------------------------------------------
+p1-scheme-a.pdf            2  94.00 x 58.00  90.00 x 54.00  94.00 x 58.00  266.46 x 164.41  DeviceCMYK
+p1-scheme-b.pdf            2  94.00 x 58.00  90.00 x 54.00  94.00 x 58.00  266.46 x 164.41  DeviceCMYK
+p2-scheme-a.pdf            2  94.00 x 58.00  90.00 x 54.00  94.00 x 58.00  266.46 x 164.41  DeviceCMYK
+p2-scheme-b.pdf            2  94.00 x 58.00  90.00 x 54.00  94.00 x 58.00  266.46 x 164.41  DeviceCMYK
+stress-scheme-a.pdf        2  94.00 x 58.00  90.00 x 54.00  94.00 x 58.00  266.46 x 164.41  DeviceCMYK
+stress-scheme-b.pdf        2  94.00 x 58.00  90.00 x 54.00  94.00 x 58.00  266.46 x 164.41  DeviceCMYK
+
+Target: MediaBox 94 x 58 mm (266.46 x 164.41 pt), TrimBox 90 x 54 mm, 2 mm bleed on every edge.
+Colour: DeviceCMYK only; no RGB, spot or raster image operators are emitted.
+Resolution: all artwork is vector, QR codes are drawn as vector modules (no bitmap below 300 dpi).
