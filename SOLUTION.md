@@ -38,7 +38,11 @@ python tools/check_ac3_safe_area.py      # RESULT: PASS
 ```
 预览图在 `docs/preview/`（220 dpi 渲染，可直接扫码验证二维码），改人只在 `data/people.json` 里改 `values` 后重跑构建即可。
 
-## 五、后续可扩展
+## 五、仓库
+
+全部源码、印刷 PDF、SVG/Word 模板、自检脚本与证据都在 https://github.com/liaoyuqing/clawhunt-2735-business-card （公开仓库，README 有从零复现的完整命令）。
+
+## 六、后续可扩展
 
 - 接入真实信息：把 `data/people.json` 的虚构值换成企业真实字段，构建脚本无需改动。
 - 增加第三套版式：在 `plan.py` 里加一个 builder，注册到 `build_plan` 的表里即可，自检脚本会自动覆盖新页面。
