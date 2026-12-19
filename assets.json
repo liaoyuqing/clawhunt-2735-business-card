@@ -3,5 +3,20 @@
     "kind": "github_repo",
     "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card",
     "title": "会员空间平台名片版式与可编辑印刷模板：2 套双面版式、6 个出血印刷 PDF、15 字段可编辑 SVG/Word 模板、三项自检脚本与印刷规格"
+  },
+  {
+    "kind": "doc",
+    "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/docs/FIGMA-IMPORT.md",
+    "title": "Figma 本地开发插件安装、字段属性清单与取证限制（v2 返修 AC2）"
+  },
+  {
+    "kind": "other",
+    "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/figma/plugin/manifest.json",
+    "title": "方案 A/B 名片组件 Figma 插件 manifest；同目录 code.js 为本地开发插件入口（配合同仓库文件导入）"
+  },
+  {
+    "kind": "other",
+    "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/specs/figma-component-spec.json",
+    "title": "Figma 组件机器可读规格：方案 A 15 项 / 方案 B 13 项 TEXT 属性、4 个变体、默认值、坐标与字体字号"
   }
 ]

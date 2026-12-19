@@ -125,9 +125,16 @@ def main(argv=None):
         "svg_files": sorted(p.name for p in out_svg.glob("*.svg")),
         "summary": summary,
     }
+    manifest["figma_plugin_files"] = ["figma/plugin/manifest.json", "figma/plugin/code.js", "figma/plugin/card-data.json"]
+    manifest["figma_spec_files"] = ["specs/figma-component-spec.json"]
     (root / "evidence" / "build-manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("build-manifest.json written")
+    import build_figma_plugin
+    # --root keeps sourcing data/tools from this project; --out-root follows build.py output redirection.
+    rc = build_figma_plugin.main(["--root", str(ROOT), "--out-root", str(root)])
+    if rc:
+        return rc
     return 0
 
 

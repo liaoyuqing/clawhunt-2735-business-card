@@ -44,5 +44,13 @@
       "text_boxes_placed": 38,
       "cards": 8
     }
+  ],
+  "figma_plugin_files": [
+    "figma/plugin/manifest.json",
+    "figma/plugin/code.js",
+    "figma/plugin/card-data.json"
+  ],
+  "figma_spec_files": [
+    "specs/figma-component-spec.json"
   ]
 }

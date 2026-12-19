@@ -1,0 +1,250 @@
+{
+  "schema": "clawhunt-2735-figma-simulated-smoke/1",
+  "scope": "SIMULATED API HARNESS ONLY — NOT a Figma runtime, not a screenshot, not a real component export; no .fig produced",
+  "command": "node tools/figma_plugin/smoke.mock.mjs",
+  "ok": true,
+  "passed": 47,
+  "total": 47,
+  "closeMessage": "2735 已生成：方案 A 15 项、方案 B 13 项 TEXT 文字属性（选中方案 A 正面可查看）",
+  "loadedFonts": [
+    "Inter|Medium",
+    "Microsoft YaHei|Regular"
+  ],
+  "checks": [
+    {
+      "name": "bundle_executes_in_simulated_api",
+      "pass": true,
+      "detail": "no synchronous exception"
+    },
+    {
+      "name": "plugin_closed_without_error",
+      "pass": true,
+      "detail": "2735 已生成：方案 A 15 项、方案 B 13 项 TEXT 文字属性（选中方案 A 正面可查看）"
+    },
+    {
+      "name": "generated_page_created",
+      "pass": true,
+      "detail": "PAGE-3"
+    },
+    {
+      "name": "two_component_sets_created",
+      "pass": true,
+      "detail": "名片 / 方案 A / 名片 / 方案 B"
+    },
+    {
+      "name": "名片 / 方案 A_exists",
+      "pass": true,
+      "detail": "名片 / 方案 A"
+    },
+    {
+      "name": "名片 / 方案 A_registered_text_property_count",
+      "pass": true,
+      "detail": "15 == 15"
+    },
+    {
+      "name": "名片 / 方案 A_all_defs_are_text",
+      "pass": true,
+      "detail": "15 defs"
+    },
+    {
+      "name": "名片 / 方案 A_two_variants",
+      "pass": true,
+      "detail": "Side=Front,Side=Back"
+    },
+    {
+      "name": "名片 / 方案 A/Side=Front_exists",
+      "pass": true,
+      "detail": "Side=Front"
+    },
+    {
+      "name": "名片 / 方案 A/Side=Front_text_layer_count",
+      "pass": true,
+      "detail": "10 == 10"
+    },
+    {
+      "name": "名片 / 方案 A/Side=Front_all_layers_named_field",
+      "pass": true,
+      "detail": "field-wordmark,field-brand_zh,field-name_zh,field-title_zh,field-dept_zh,field-mobile,field-landline,field-email,field-address_zh,field-tagline"
+    },
+    {
+      "name": "名片 / 方案 A/Side=Front_all_refs_target_set_text_key",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "名片 / 方案 A/Side=Front_refs_unique",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "名片 / 方案 A/Side=Front_default_chars_match_property_defaults",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "名片 / 方案 A/Side=Front_dimensions_px",
+      "pass": true,
+      "detail": "355.276x219.213"
+    },
+    {
+      "name": "名片 / 方案 A/Side=Back_exists",
+      "pass": true,
+      "detail": "Side=Back"
+    },
+    {
+      "name": "名片 / 方案 A/Side=Back_text_layer_count",
+      "pass": true,
+      "detail": "10 == 10"
+    },
+    {
+      "name": "名片 / 方案 A/Side=Back_all_layers_named_field",
+      "pass": true,
+      "detail": "field-wordmark,field-tagline,field-name_en,field-title_en,field-dept_en,field-mobile,field-landline,field-email,field-address_en,field-date_line"
+    },
+    {
+      "name": "名片 / 方案 A/Side=Back_all_refs_target_set_text_key",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "名片 / 方案 A/Side=Back_refs_unique",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "名片 / 方案 A/Side=Back_default_chars_match_property_defaults",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "名片 / 方案 A/Side=Back_dimensions_px",
+      "pass": true,
+      "detail": "355.276x219.213"
+    },
+    {
+      "name": "名片 / 方案 B_exists",
+      "pass": true,
+      "detail": "名片 / 方案 B"
+    },
+    {
+      "name": "名片 / 方案 B_registered_text_property_count",
+      "pass": true,
+      "detail": "13 == 13"
+    },
+    {
+      "name": "名片 / 方案 B_all_defs_are_text",
+      "pass": true,
+      "detail": "13 defs"
+    },
+    {
+      "name": "名片 / 方案 B_two_variants",
+      "pass": true,
+      "detail": "Side=Front,Side=Back"
+    },
+    {
+      "name": "名片 / 方案 B/Side=Front_exists",
+      "pass": true,
+      "detail": "Side=Front"
+    },
+    {
+      "name": "名片 / 方案 B/Side=Front_text_layer_count",
+      "pass": true,
+      "detail": "7 == 7"
+    },
+    {
+      "name": "名片 / 方案 B/Side=Front_all_layers_named_field",
+      "pass": true,
+      "detail": "field-wordmark,field-brand_zh,field-tagline,field-name_zh,field-name_en,field-title_zh,field-dept_zh"
+    },
+    {
+      "name": "名片 / 方案 B/Side=Front_all_refs_target_set_text_key",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "名片 / 方案 B/Side=Front_refs_unique",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "名片 / 方案 B/Side=Front_default_chars_match_property_defaults",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "名片 / 方案 B/Side=Front_dimensions_px",
+      "pass": true,
+      "detail": "355.276x219.213"
+    },
+    {
+      "name": "名片 / 方案 B/Side=Back_exists",
+      "pass": true,
+      "detail": "Side=Back"
+    },
+    {
+      "name": "名片 / 方案 B/Side=Back_text_layer_count",
+      "pass": true,
+      "detail": "11 == 11"
+    },
+    {
+      "name": "名片 / 方案 B/Side=Back_all_layers_named_field",
+      "pass": true,
+      "detail": "field-name_zh,field-name_en,field-title_zh,field-title_en,field-dept_zh,field-dept_en,field-email,field-address_zh,field-tagline,field-mobile,field-landline"
+    },
+    {
+      "name": "名片 / 方案 B/Side=Back_all_refs_target_set_text_key",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "名片 / 方案 B/Side=Back_refs_unique",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "名片 / 方案 B/Side=Back_default_chars_match_property_defaults",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "名片 / 方案 B/Side=Back_dimensions_px",
+      "pass": true,
+      "detail": "355.276x219.213"
+    },
+    {
+      "name": "page_plugin_data_summary_parses",
+      "pass": true,
+      "detail": "sets=2"
+    },
+    {
+      "name": "summary_text_property_counts_15_13",
+      "pass": true,
+      "detail": "15,13"
+    },
+    {
+      "name": "summary_fonts_selected",
+      "pass": true,
+      "detail": "{\"latin\":{\"family\":\"Inter\",\"style\":\"Medium\"},\"han\":{\"family\":\"Microsoft YaHei\",\"style\":\"Regular\"},\"availableCount\":4}"
+    },
+    {
+      "name": "first_variant_A_selected",
+      "pass": true,
+      "detail": "[\"COMPONENT-4\"]"
+    },
+    {
+      "name": "viewport_zoom_to_first_set",
+      "pass": true,
+      "detail": "[[\"COMPONENT_SET-468\"]]"
+    },
+    {
+      "name": "chosen_fonts_loaded_before_text",
+      "pass": true,
+      "detail": "Inter|Medium, Microsoft YaHei|Regular"
+    },
+    {
+      "name": "page_one_untouched",
+      "pass": true,
+      "detail": "original page untouched"
+    }
+  ]
+}

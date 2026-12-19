@@ -1,0 +1,847 @@
+{
+  "schema": "clawhunt-2735-figma-plugin-check/1",
+  "scope": "static_and_pure_model_only; Figma runtime, property-panel screenshot and local .fig export were NOT obtained in this environment",
+  "command": "node tools/check_figma_plugin.mjs",
+  "ok": true,
+  "passed": 128,
+  "total": 128,
+  "modelValidation": {
+    "passed": 45,
+    "total": 45
+  },
+  "componentSummary": [
+    {
+      "id": "scheme-a",
+      "setName": "名片 / 方案 A",
+      "textProperties": 15,
+      "properties": [
+        {
+          "name": "wordmark｜拉丁字标",
+          "type": "TEXT",
+          "defaultValue": "MEMBER SPACE"
+        },
+        {
+          "name": "brand_zh｜中文品牌字标",
+          "type": "TEXT",
+          "defaultValue": "会员空间"
+        },
+        {
+          "name": "name_zh｜中文姓名",
+          "type": "TEXT",
+          "defaultValue": "林知远"
+        },
+        {
+          "name": "title_zh｜中文职务",
+          "type": "TEXT",
+          "defaultValue": "产业资源对接 平台运营总监"
+        },
+        {
+          "name": "dept_zh｜中文部门",
+          "type": "TEXT",
+          "defaultValue": "会员拓展部"
+        },
+        {
+          "name": "mobile｜手机",
+          "type": "TEXT",
+          "defaultValue": "+86 138 0000 0000"
+        },
+        {
+          "name": "landline｜座机",
+          "type": "TEXT",
+          "defaultValue": "+86 21 0000 0000"
+        },
+        {
+          "name": "email｜电子邮箱",
+          "type": "TEXT",
+          "defaultValue": "ziyuan.lin@example.com"
+        },
+        {
+          "name": "address_zh｜中文地址",
+          "type": "TEXT",
+          "defaultValue": "上海市浦东新区示例路 100 号 A 座 18 层"
+        },
+        {
+          "name": "tagline｜品牌标语",
+          "type": "TEXT",
+          "defaultValue": "连接产业资源"
+        },
+        {
+          "name": "name_en｜英文姓名",
+          "type": "TEXT",
+          "defaultValue": "Zhiyuan L. Marlowe"
+        },
+        {
+          "name": "title_en｜英文职务",
+          "type": "TEXT",
+          "defaultValue": "Director, Platform Operations"
+        },
+        {
+          "name": "dept_en｜英文部门",
+          "type": "TEXT",
+          "defaultValue": "Membership Development"
+        },
+        {
+          "name": "address_en｜英文地址",
+          "type": "TEXT",
+          "defaultValue": "Tower A, 18F, 100 Example Road, Pudong, Shanghai"
+        },
+        {
+          "name": "date_line｜日期标记",
+          "type": "TEXT",
+          "defaultValue": "2031.04"
+        }
+      ],
+      "variants": [
+        {
+          "id": "scheme-a-front",
+          "name": "Side=Front",
+          "widthPx": 355.276,
+          "heightPx": 219.213,
+          "boundTextNodes": 10
+        },
+        {
+          "id": "scheme-a-back",
+          "name": "Side=Back",
+          "widthPx": 355.276,
+          "heightPx": 219.213,
+          "boundTextNodes": 10
+        }
+      ]
+    },
+    {
+      "id": "scheme-b",
+      "setName": "名片 / 方案 B",
+      "textProperties": 13,
+      "properties": [
+        {
+          "name": "wordmark｜拉丁字标",
+          "type": "TEXT",
+          "defaultValue": "MEMBER SPACE"
+        },
+        {
+          "name": "brand_zh｜中文品牌字标",
+          "type": "TEXT",
+          "defaultValue": "会员空间"
+        },
+        {
+          "name": "tagline｜品牌标语",
+          "type": "TEXT",
+          "defaultValue": "连接产业资源"
+        },
+        {
+          "name": "name_zh｜中文姓名",
+          "type": "TEXT",
+          "defaultValue": "林知远"
+        },
+        {
+          "name": "name_en｜英文姓名",
+          "type": "TEXT",
+          "defaultValue": "Zhiyuan L. Marlowe"
+        },
+        {
+          "name": "title_zh｜中文职务",
+          "type": "TEXT",
+          "defaultValue": "产业资源对接 平台运营总监"
+        },
+        {
+          "name": "dept_zh｜中文部门",
+          "type": "TEXT",
+          "defaultValue": "会员拓展部"
+        },
+        {
+          "name": "title_en｜英文职务",
+          "type": "TEXT",
+          "defaultValue": "Director, Platform Operations"
+        },
+        {
+          "name": "dept_en｜英文部门",
+          "type": "TEXT",
+          "defaultValue": "Membership Development"
+        },
+        {
+          "name": "email｜电子邮箱",
+          "type": "TEXT",
+          "defaultValue": "ziyuan.lin@example.com"
+        },
+        {
+          "name": "address_zh｜中文地址",
+          "type": "TEXT",
+          "defaultValue": "上海市浦东新区示例路 100 号 A 座 18 层"
+        },
+        {
+          "name": "mobile｜手机",
+          "type": "TEXT",
+          "defaultValue": "+86 138 0000 0000"
+        },
+        {
+          "name": "landline｜座机",
+          "type": "TEXT",
+          "defaultValue": "+86 21 0000 0000"
+        }
+      ],
+      "variants": [
+        {
+          "id": "scheme-b-front",
+          "name": "Side=Front",
+          "widthPx": 355.276,
+          "heightPx": 219.213,
+          "boundTextNodes": 7
+        },
+        {
+          "id": "scheme-b-back",
+          "name": "Side=Back",
+          "widthPx": 355.276,
+          "heightPx": 219.213,
+          "boundTextNodes": 11
+        }
+      ]
+    }
+  ],
+  "artifactFingerprints": {
+    "specs/figma-component-spec.json": "sha256:724209b4bd2299fa",
+    "figma/plugin/code.js": "sha256:23ff63787c69c246",
+    "figma/plugin/manifest.json": "sha256:ee2da016a641e418"
+  },
+  "checks": [
+    {
+      "name": "model_preflight_all_passed",
+      "pass": true,
+      "detail": "45/45"
+    },
+    {
+      "name": "model:two_scheme_component_sets",
+      "pass": true,
+      "detail": "scheme-a,scheme-b"
+    },
+    {
+      "name": "model:scheme-a_text_properties_at_least_7",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "name": "model:scheme-a_text_properties_expected_count",
+      "pass": true,
+      "detail": "15 == 15"
+    },
+    {
+      "name": "model:scheme-a_property_names_unique",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "name": "model:scheme-a_all_properties_are_text",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "name": "model:scheme-a_defaults_match_p1",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "name": "model:scheme-a_two_sides_both_at_least_7",
+      "pass": true,
+      "detail": "Front:10 Back:10"
+    },
+    {
+      "name": "model:scheme-a/Front_dimensions_94x58mm",
+      "pass": true,
+      "detail": "355.276x219.213 px"
+    },
+    {
+      "name": "model:scheme-a/Front_bound_text_count",
+      "pass": true,
+      "detail": "10 == 10"
+    },
+    {
+      "name": "model:scheme-a/Front_every_text_has_property",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "model:scheme-a/Front_one_text_node_per_property",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "model:scheme-a/Front_properties_known_to_set",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "model:scheme-a/Front_text_boxes_inside_safe_area",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "model:scheme-a/Front_font_sizes_legal",
+      "pass": true,
+      "detail": "6.4/6.4/15/8.4/7/6.8/6.8/6.8/6.8/6.2"
+    },
+    {
+      "name": "model:scheme-a/Front_line_counts_legal",
+      "pass": true,
+      "detail": "1/1/1/1/1/1/1/1/1/1"
+    },
+    {
+      "name": "model:scheme-a/Back_dimensions_94x58mm",
+      "pass": true,
+      "detail": "355.276x219.213 px"
+    },
+    {
+      "name": "model:scheme-a/Back_bound_text_count",
+      "pass": true,
+      "detail": "10 == 10"
+    },
+    {
+      "name": "model:scheme-a/Back_every_text_has_property",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "model:scheme-a/Back_one_text_node_per_property",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "model:scheme-a/Back_properties_known_to_set",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "model:scheme-a/Back_text_boxes_inside_safe_area",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "model:scheme-a/Back_font_sizes_legal",
+      "pass": true,
+      "detail": "6.4/6.2/13.1/8/7/6.8/6.8/6.8/6.6/6"
+    },
+    {
+      "name": "model:scheme-a/Back_line_counts_legal",
+      "pass": true,
+      "detail": "1/1/1/1/1/1/1/1/1/1"
+    },
+    {
+      "name": "model:scheme-b_text_properties_at_least_7",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "name": "model:scheme-b_text_properties_expected_count",
+      "pass": true,
+      "detail": "13 == 13"
+    },
+    {
+      "name": "model:scheme-b_property_names_unique",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "name": "model:scheme-b_all_properties_are_text",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "name": "model:scheme-b_defaults_match_p1",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "name": "model:scheme-b_two_sides_both_at_least_7",
+      "pass": true,
+      "detail": "Front:7 Back:11"
+    },
+    {
+      "name": "model:scheme-b/Front_dimensions_94x58mm",
+      "pass": true,
+      "detail": "355.276x219.213 px"
+    },
+    {
+      "name": "model:scheme-b/Front_bound_text_count",
+      "pass": true,
+      "detail": "7 == 7"
+    },
+    {
+      "name": "model:scheme-b/Front_every_text_has_property",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "model:scheme-b/Front_one_text_node_per_property",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "model:scheme-b/Front_properties_known_to_set",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "model:scheme-b/Front_text_boxes_inside_safe_area",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "model:scheme-b/Front_font_sizes_legal",
+      "pass": true,
+      "detail": "6.4/6.4/6.2/15/11.9/8.4/7"
+    },
+    {
+      "name": "model:scheme-b/Front_line_counts_legal",
+      "pass": true,
+      "detail": "1/1/1/1/1/1/1"
+    },
+    {
+      "name": "model:scheme-b/Back_dimensions_94x58mm",
+      "pass": true,
+      "detail": "355.276x219.213 px"
+    },
+    {
+      "name": "model:scheme-b/Back_bound_text_count",
+      "pass": true,
+      "detail": "11 == 11"
+    },
+    {
+      "name": "model:scheme-b/Back_every_text_has_property",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "model:scheme-b/Back_one_text_node_per_property",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "model:scheme-b/Back_properties_known_to_set",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "model:scheme-b/Back_text_boxes_inside_safe_area",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "model:scheme-b/Back_font_sizes_legal",
+      "pass": true,
+      "detail": "15/10.9/8.4/8/6.6/6.6/6.8/6.8/6.2/6.8/6.8"
+    },
+    {
+      "name": "model:scheme-b/Back_line_counts_legal",
+      "pass": true,
+      "detail": "1/1/1/1/1/1/1/1/1/1/1"
+    },
+    {
+      "name": "two_sets_exactly",
+      "pass": true,
+      "detail": "scheme-a,scheme-b"
+    },
+    {
+      "name": "set_a_name",
+      "pass": true,
+      "detail": "名片 / 方案 A"
+    },
+    {
+      "name": "set_b_name",
+      "pass": true,
+      "detail": "名片 / 方案 B"
+    },
+    {
+      "name": "set_a_15_text_properties",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "name": "set_b_13_text_properties",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "name": "set_a_field_order",
+      "pass": true,
+      "detail": "wordmark,brand_zh,name_zh,title_zh,dept_zh,mobile,landline,email,address_zh,tagline,name_en,title_en,dept_en,address_en,date_line"
+    },
+    {
+      "name": "set_b_field_order",
+      "pass": true,
+      "detail": "wordmark,brand_zh,tagline,name_zh,name_en,title_zh,dept_zh,title_en,dept_en,email,address_zh,mobile,landline"
+    },
+    {
+      "name": "all_15_fields_covered",
+      "pass": true,
+      "detail": "A 15 + B 13, union 15"
+    },
+    {
+      "name": "scheme-a_properties_are_text_with_defaults",
+      "pass": true,
+      "detail": "15 props"
+    },
+    {
+      "name": "scheme-a_at_least_7_text_properties",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "name": "scheme-a-front_bound_texts_exact",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "scheme-a-front_at_least_7_texts",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "scheme-a-front_field_order_matches_plan",
+      "pass": true,
+      "detail": "wordmark,brand_zh,name_zh,title_zh,dept_zh,mobile,landline,email,address_zh,tagline"
+    },
+    {
+      "name": "scheme-a-front_every_text_is_bound_to_set_property",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "scheme-a-front_font_keys_follow_fields",
+      "pass": true,
+      "detail": "latin/han"
+    },
+    {
+      "name": "scheme-a-back_bound_texts_exact",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "scheme-a-back_at_least_7_texts",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "scheme-a-back_field_order_matches_plan",
+      "pass": true,
+      "detail": "wordmark,tagline,name_en,title_en,dept_en,mobile,landline,email,address_en,date_line"
+    },
+    {
+      "name": "scheme-a-back_every_text_is_bound_to_set_property",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "scheme-a-back_font_keys_follow_fields",
+      "pass": true,
+      "detail": "latin/han"
+    },
+    {
+      "name": "scheme-b_properties_are_text_with_defaults",
+      "pass": true,
+      "detail": "13 props"
+    },
+    {
+      "name": "scheme-b_at_least_7_text_properties",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "name": "scheme-b-front_bound_texts_exact",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "scheme-b-front_at_least_7_texts",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "scheme-b-front_field_order_matches_plan",
+      "pass": true,
+      "detail": "wordmark,brand_zh,tagline,name_zh,name_en,title_zh,dept_zh"
+    },
+    {
+      "name": "scheme-b-front_every_text_is_bound_to_set_property",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "scheme-b-front_font_keys_follow_fields",
+      "pass": true,
+      "detail": "latin/han"
+    },
+    {
+      "name": "scheme-b-back_bound_texts_exact",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "scheme-b-back_at_least_7_texts",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "scheme-b-back_field_order_matches_plan",
+      "pass": true,
+      "detail": "name_zh,name_en,title_zh,title_en,dept_zh,dept_en,email,address_zh,tagline,mobile,landline"
+    },
+    {
+      "name": "scheme-b-back_every_text_is_bound_to_set_property",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "scheme-b-back_font_keys_follow_fields",
+      "pass": true,
+      "detail": "han/latin"
+    },
+    {
+      "name": "page_px_94mm",
+      "pass": true,
+      "detail": 355.276
+    },
+    {
+      "name": "page_px_58mm",
+      "pass": true,
+      "detail": 219.213
+    },
+    {
+      "name": "all_variant_dimensions_94x58mm",
+      "pass": true,
+      "detail": "4 variants"
+    },
+    {
+      "name": "all_layouts_present",
+      "pass": true,
+      "detail": "scheme-a-front,scheme-a-back,scheme-b-front,scheme-b-back"
+    },
+    {
+      "name": "default_fit_a_front_name_zh_15pt",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "name": "default_fit_a_back_name_en_13_1pt",
+      "pass": true,
+      "detail": 13.1
+    },
+    {
+      "name": "default_fit_b_front_name_en_11_9pt",
+      "pass": true,
+      "detail": 11.9
+    },
+    {
+      "name": "default_fit_b_back_name_en_10_9pt",
+      "pass": true,
+      "detail": 10.9
+    },
+    {
+      "name": "default_fit_b_back_dept_zh_6_6pt",
+      "pass": true,
+      "detail": 6.6
+    },
+    {
+      "name": "default_fit_b_back_dept_en_6_6pt",
+      "pass": true,
+      "detail": 6.6
+    },
+    {
+      "name": "default_fit_never_below_min",
+      "pass": true,
+      "detail": "all fitted defaults legal"
+    },
+    {
+      "name": "scheme-a-front_qr_presence",
+      "pass": true,
+      "detail": "37x37 matrix"
+    },
+    {
+      "name": "scheme-a-front_qr_matrix_37x37",
+      "pass": true,
+      "detail": "37 rows=37"
+    },
+    {
+      "name": "scheme-a-front_qr_dark_modules_437",
+      "pass": true,
+      "detail": 437
+    },
+    {
+      "name": "scheme-a-front_qr_size_12mm",
+      "pass": true,
+      "detail": "45.354x45.354 px"
+    },
+    {
+      "name": "scheme-a-front_qr_payload_p1",
+      "pass": true,
+      "detail": "https://card.example.com/p1"
+    },
+    {
+      "name": "scheme-a-back_qr_presence",
+      "pass": true,
+      "detail": "37x37 matrix"
+    },
+    {
+      "name": "scheme-a-back_qr_matrix_37x37",
+      "pass": true,
+      "detail": "37 rows=37"
+    },
+    {
+      "name": "scheme-a-back_qr_dark_modules_437",
+      "pass": true,
+      "detail": 437
+    },
+    {
+      "name": "scheme-a-back_qr_size_12mm",
+      "pass": true,
+      "detail": "45.354x45.354 px"
+    },
+    {
+      "name": "scheme-a-back_qr_payload_p1",
+      "pass": true,
+      "detail": "https://card.example.com/p1"
+    },
+    {
+      "name": "scheme-b-front_qr_presence",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "scheme-b-back_qr_presence",
+      "pass": true,
+      "detail": "37x37 matrix"
+    },
+    {
+      "name": "scheme-b-back_qr_matrix_37x37",
+      "pass": true,
+      "detail": "37 rows=37"
+    },
+    {
+      "name": "scheme-b-back_qr_dark_modules_437",
+      "pass": true,
+      "detail": 437
+    },
+    {
+      "name": "scheme-b-back_qr_size_12mm",
+      "pass": true,
+      "detail": "45.354x45.354 px"
+    },
+    {
+      "name": "scheme-b-back_qr_payload_p1",
+      "pass": true,
+      "detail": "https://card.example.com/p1"
+    },
+    {
+      "name": "all_shapes_have_finite_geometry",
+      "pass": true,
+      "detail": "rect/ellipse/line/group descriptors"
+    },
+    {
+      "name": "sample_values_all_15_fields",
+      "pass": true,
+      "detail": "p1,p2,stress"
+    },
+    {
+      "name": "zh_property_labels_15",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "name": "spec_equals_plugin_card_data",
+      "pass": true,
+      "detail": "specs/figma-component-spec.json == figma/plugin/card-data.json"
+    },
+    {
+      "name": "manifest_name",
+      "pass": true,
+      "detail": "ClawHunt 2735 · 名片组件生成器"
+    },
+    {
+      "name": "manifest_id",
+      "pass": true,
+      "detail": "clawhunt-2735-card-builder"
+    },
+    {
+      "name": "manifest_api",
+      "pass": true,
+      "detail": "1.0.0"
+    },
+    {
+      "name": "manifest_main",
+      "pass": true,
+      "detail": "code.js"
+    },
+    {
+      "name": "manifest_editor_figma",
+      "pass": true,
+      "detail": "[\"figma\"]"
+    },
+    {
+      "name": "manifest_no_network_or_remote_code",
+      "pass": true,
+      "detail": "no networkAccess, no UI iframe"
+    },
+    {
+      "name": "bundle_embeds_model_source",
+      "pass": true,
+      "detail": "pure model text present"
+    },
+    {
+      "name": "bundle_no_template_placeholder",
+      "pass": true,
+      "detail": "data embedded"
+    },
+    {
+      "name": "api_create_component",
+      "pass": true,
+      "detail": "figma.createComponent()"
+    },
+    {
+      "name": "api_combine_as_variants",
+      "pass": true,
+      "detail": "figma.combineAsVariants(...)"
+    },
+    {
+      "name": "api_load_fonts_async",
+      "pass": true,
+      "detail": "font discovery and load"
+    },
+    {
+      "name": "api_add_text_component_property",
+      "pass": true,
+      "detail": "set-level TEXT property loop"
+    },
+    {
+      "name": "api_bind_characters_to_property",
+      "pass": true,
+      "detail": "componentPropertyReferences characters binding"
+    },
+    {
+      "name": "api_reads_actual_text_property_definitions",
+      "pass": true,
+      "detail": "runtime count guard"
+    },
+    {
+      "name": "api_selection_and_viewport",
+      "pass": true,
+      "detail": "select A front; zoom to set A"
+    },
+    {
+      "name": "api_close_plugin",
+      "pass": true,
+      "detail": "reports generation summary via closePlugin message"
+    },
+    {
+      "name": "bundle_compiles_without_running",
+      "pass": true,
+      "detail": "vm.Script parse only; no figma runtime executed"
+    },
+    {
+      "name": "bundle_has_no_hidden_transport_stub",
+      "pass": true,
+      "detail": "no evidence bridge or network calls in plugin"
+    },
+    {
+      "name": "tracked_plugin_is_bundled_not_mock",
+      "pass": true,
+      "detail": "44938 bytes"
+    }
+  ]
+}

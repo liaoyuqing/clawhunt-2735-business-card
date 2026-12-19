@@ -1,0 +1,9 @@
+{
+  "name": "ClawHunt 2735 · 名片组件生成器",
+  "id": "clawhunt-2735-card-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ]
+}
