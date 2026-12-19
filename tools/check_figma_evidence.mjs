@@ -2,6 +2,8 @@
 // Integrity checks for the Figma Desktop runtime evidence recorded in docs/checks/ac2-figma-run.json.
 // This script never launches Figma and never edits the evidence binaries: it verifies existence,
 // byte sizes, SHA-256 digests, PNG dimensions and the .fig ZIP payload against the run record.
+// Live text sources (code.js and the run record) are normalised CRLF→LF before hashing so Git for
+// Windows checkouts give the same digest as the LF blobs; binary evidence is hashed byte-for-byte.
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -20,6 +22,8 @@ const checks = [];
 const add = (name, pass, detail) => checks.push({ name, pass: !!pass, detail: detail === undefined ? "" : String(detail) });
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel));
 const sha = (buf) => crypto.createHash("sha256").update(buf).digest("hex").toUpperCase();
+const lfText = (buf) => Buffer.from(buf.toString("utf8").replace(/\r\n/g, "\n"), "utf8");
+const shaText = (buf) => sha(lfText(buf));
 const record = JSON.parse(read("docs/checks/ac2-figma-run.json").toString("utf8"));
 const manifest = JSON.parse(read("figma/plugin/manifest.json").toString("utf8"));
 const evidence = new Map(record.evidence.map((item) => [item.path, item]));
@@ -78,7 +82,8 @@ add("runtime_document_named_untitled", record.run.document_name === "Untitled", 
 add("manifest_live_id_and_entry", manifest.id === record.manifest.id && manifest.main === record.manifest.main && manifest.main === "code.js", manifest.id + " / " + manifest.main);
 add("manifest_live_name_api_editor", manifest.name === record.manifest.name && manifest.api === record.manifest.api && JSON.stringify(manifest.editorType) === JSON.stringify(record.manifest.editorType), manifest.name);
 const pluginBuf = read(record.plugin.path);
-add("plugin_live_size_and_sha256", pluginBuf.length === record.plugin.bytes && sha(pluginBuf) === "41AA40B24287B9080B53B2E40B204980F5FAB3A72A7F186B30891322369C5148", pluginBuf.length + " bytes / " + sha(pluginBuf).slice(0, 16));
+const pluginLfBuf = lfText(pluginBuf);
+add("plugin_live_size_and_sha256", pluginLfBuf.length === record.plugin.bytes && sha(pluginLfBuf) === "41AA40B24287B9080B53B2E40B204980F5FAB3A72A7F186B30891322369C5148", pluginLfBuf.length + " bytes after CRLF→LF / " + sha(pluginLfBuf).slice(0, 16) + " (worktree " + pluginBuf.length + " bytes)");
 add("runtime_guard_mentioned_in_code", fs.readFileSync(path.join(ROOT, "figma", "plugin", "code.js"), "utf8").includes("actualTextProps.length !== setPlan.textPropertyCount"), "actual TEXT definitions are asserted after property registration");
 
 // Runtime counts and geometry recorded from the observed component sets.
@@ -135,7 +140,7 @@ add("runtime_separate_from_static_and_smoke", record.limitations.some((x) => x.i
 const passed = checks.filter((c) => c.pass).length;
 const total = checks.length;
 const failed = checks.filter((c) => !c.pass);
-const report = { schema: "clawhunt-2735-figma-evidence-check/1", command: "node tools/check_figma_evidence.mjs", scope: "figma_desktop_runtime_evidence_integrity", ok: failed.length === 0, passed, total, runRecord: { path: "docs/checks/ac2-figma-run.json", sha256: sha(read("docs/checks/ac2-figma-run.json")) }, evidence: record.evidence.map((e) => ({ id: e.id, path: e.path, bytes: e.bytes, sha256: e.sha256.toUpperCase() })), checks };
+const report = { schema: "clawhunt-2735-figma-evidence-check/1", command: "node tools/check_figma_evidence.mjs", scope: "figma_desktop_runtime_evidence_integrity", ok: failed.length === 0, passed, total, runRecord: { path: "docs/checks/ac2-figma-run.json", sha256: shaText(read("docs/checks/ac2-figma-run.json")) }, evidence: record.evidence.map((e) => ({ id: e.id, path: e.path, bytes: e.bytes, sha256: e.sha256.toUpperCase() })), checks };
 if (outPath) { fs.mkdirSync(path.dirname(outPath), { recursive: true }); fs.writeFileSync(outPath, JSON.stringify(report, null, 2) + "\n", "utf8"); }
 console.log("Figma Desktop runtime evidence checks: " + passed + "/" + total + " passed (" + (outPath ? path.relative(ROOT, outPath) : "not written") + ")");
 console.log("Evidence: " + record.evidence.map((e) => path.basename(e.path) + "=" + e.bytes + "B").join(", "));

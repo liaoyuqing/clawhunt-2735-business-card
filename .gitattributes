@@ -1,0 +1,6 @@
+# Generated plugin/spec text is content-hashed as LF text; keep Windows checkouts stable.
+figma/plugin/code.js text eol=lf
+figma/plugin/manifest.json text eol=lf
+figma/plugin/card-data.json text eol=lf
+specs/figma-component-spec.json text eol=lf
+docs/checks/*.json text eol=lf

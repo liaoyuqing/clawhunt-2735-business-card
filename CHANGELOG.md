@@ -10,6 +10,7 @@
 - **追加缺陷（方案 B 正面居中）**：`tools/cardkit/plan.py` 将 Logo 移至 x=40.6 mm（bbox 40.6–51.4、中心 46.0 mm），`wordmark`/`brand_zh`/`tagline` 三个顶部文字框改以共同中心线 46.0 mm 对称（y、尺寸、样式不变），与下方身份块同轴。`tools/build.py` 同源重建受影响 PDF/SVG/Word/规格/插件；`tools/check_ac1_geometry.py` 新增 12 项居中回归断言并刷新预览图。修复后的新 `code.js` 已在 Figma 重跑，现存 `.fig` 与三张截图均对应修复后几何。
 - 文档：重写 `docs/FIGMA-IMPORT.md` 为安装/字段/真实运行证据与局限；更新 `figma/plugin/README.md`、`README.md`、`SOLUTION.md`；`assets.json` 保留 v1 原仓库条目并增补真实证据与文档链接。
 - 未改动：除方案 B 正面因居中修复重建的派生文件外，其余方案/面的 PDF、SVG、Word、打印规格、虚构数据与 v1 验收语义不变；AC1 复跑 12 页 0 问题（另 12/12 居中），旧 AC2 可编辑 PASS，AC3 仍 12 页 0 越界（最小 6.00 pt）。
+- 跨平台复现：`tools/check_figma_evidence.mjs` 对活文本 `code.js` 与运行记录的摘要先归一 CRLF→LF（二进制证据仍逐字节 SHA-256），并新增 `.gitattributes` 固定生成文本为 LF；Windows `core.autocrlf=true` 干净检出不再因 45311 B 的 CRLF 副本误报，仍为 **50/50 PASS**。
 
 ## 2026-12-14 · v1.0.0
 

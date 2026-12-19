@@ -89,7 +89,7 @@
     {
       "name": "plugin_live_size_and_sha256",
       "pass": true,
-      "detail": "44938 bytes / 41AA40B24287B908"
+      "detail": "44938 bytes after CRLF→LF / 41AA40B24287B908 (worktree 44938 bytes)"
     },
     {
       "name": "runtime_guard_mentioned_in_code",
