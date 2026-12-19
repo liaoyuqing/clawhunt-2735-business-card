@@ -25,6 +25,113 @@ import fitz  # PyMuPDF, reports glyph-level boxes for the text checks
 
 TOL = 0.02  # mm
 PT = 72.0 / 25.4
+SHARED_AXIS_X = 46.0  # mm: centre of the 6..86 mm safe area in scheme B front
+
+
+def _shape_bounds(shape):
+    """Geometric bounds of one vector primitive, in mm (stroke width excluded)."""
+    op = shape["op"]
+    if op in ("rect", "roundrect"):
+        return tuple(float(value) for value in shape["box"])
+    if op == "polyline":
+        points = shape["points"]
+        xs, ys = zip(*points)
+        return (min(xs), min(ys), max(xs), max(ys))
+    if op == "line":
+        x0, y0 = shape["p1"]
+        x1, y1 = shape["p2"]
+        return (min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
+    if op == "circle":
+        cx, cy = shape["center"]
+        radius = shape["radius"]
+        return (cx - radius, cy - radius, cx + radius, cy + radius)
+    raise ValueError("unsupported shape primitive: %r" % op)
+
+
+def check_scheme_b_front_centering():
+    """Regression for AC2 artwork: the report-covered top lockup sits on x=46.0 mm.
+
+    The first planned primitive is the safe-area hairline; every following primitive
+    belongs to the logo mark. The four upper text boxes (name/title/department) keep
+    their original boxes and share the same centre axis.
+    """
+    sys.path.insert(0, str(ROOT / "tools"))
+    from cardkit import plan
+
+    with open(ROOT / "data" / "people.json", encoding="utf-8") as handle:
+        people = json.load(handle)["people"]
+    person = next(item for item in people if item["id"] == "p1")
+    body = plan.build_plan("scheme-b", "front", person["values"])
+    checks = []
+    problems = []
+
+    def require(name, condition, detail):
+        checks.append({"name": name, "ok": bool(condition), "detail": detail})
+        if not condition:
+            problems.append("scheme-b front centring: %s (%s)" % (name, detail))
+
+    def near(actual, expected, tolerance=1e-6):
+        return abs(actual - expected) <= tolerance
+
+    def rounded(values):
+        return [round(float(value), 4) for value in values]
+
+    shapes = body["shapes"]
+    mark_shapes = shapes[1:]
+    bounds = [_shape_bounds(shape) for shape in mark_shapes]
+    logo_box = (min(b[0] for b in bounds), min(b[1] for b in bounds),
+                max(b[2] for b in bounds), max(b[3] for b in bounds))
+    logo_centre_x = (logo_box[0] + logo_box[2]) / 2.0
+    expected_logo_box = (40.6, 38.2, 51.4, 49.0)
+    require("logo_mark_centre_x_46", near(logo_centre_x, SHARED_AXIS_X),
+            "centre %.4f mm, bbox %s mm" % (logo_centre_x, rounded(logo_box)))
+    require("logo_mark_bbox_and_size_unchanged",
+            all(near(a, e, 1e-5) for a, e in zip(logo_box, expected_logo_box)),
+            "bbox %s mm, expected %s mm" % (rounded(logo_box), rounded(expected_logo_box)))
+
+    texts = {item["field"]: item for item in body["texts"]}
+    expected_top_boxes = {
+        "wordmark": (21.0, 34.2, 71.0, 37.6),
+        "brand_zh": (25.0, 31.0, 67.0, 34.2),
+        "tagline": (21.0, 27.8, 71.0, 30.6),
+    }
+    expected_body_boxes = {
+        "name_zh": (6.8, 20.4, 85.2, 25.6),
+        "name_en": (6.8, 14.4, 85.2, 19.8),
+        "title_zh": (6.8, 10.4, 85.2, 14.2),
+        "dept_zh": (6.8, 6.3, 85.2, 10.0),
+    }
+    for field, expected in expected_top_boxes.items():
+        box = tuple(texts[field]["box"])
+        require(field + "_box_recentred_only",
+                all(near(a, e, 1e-6) for a, e in zip(box, expected)),
+                "box %s mm, expected %s mm (original y/height kept)" % (rounded(box), rounded(expected)))
+    for field, expected in expected_body_boxes.items():
+        box = tuple(texts[field]["box"])
+        require(field + "_box_unchanged",
+                all(near(a, e, 1e-6) for a, e in zip(box, expected)),
+                "box %s mm, expected %s mm" % (rounded(box), rounded(expected)))
+
+    centres = {field: (box[0] + box[2]) / 2.0 for field, box in
+               ((item["field"], item["box"]) for item in body["texts"])}
+    require("top_three_text_centres_x_46",
+            all(near(centres[field], SHARED_AXIS_X) for field in expected_top_boxes),
+            ", ".join("%s=%.4f" % (field, centres[field]) for field in expected_top_boxes) + " mm")
+    require("body_four_text_centres_x_46",
+            all(near(centres[field], SHARED_AXIS_X) for field in expected_body_boxes),
+            ", ".join("%s=%.4f" % (field, centres[field]) for field in expected_body_boxes) + " mm")
+    require("logo_and_all_seven_text_boxes_share_axis",
+            near(logo_centre_x, SHARED_AXIS_X) and all(near(value, SHARED_AXIS_X) for value in centres.values()),
+            "logo=%.4f; text centres=%s mm" % (logo_centre_x, rounded(centres.values())))
+
+    passed = sum(1 for item in checks if item["ok"])
+    return {
+        "axis_x_mm": SHARED_AXIS_X,
+        "logo_bbox_mm": rounded(logo_box),
+        "logo_centre_x_mm": round(logo_centre_x, 4),
+        "text_centres_x_mm": {key: round(value, 4) for key, value in centres.items()},
+        "passed": passed, "total": len(checks), "checks": checks,
+    }, problems
 
 
 def mm(box):
@@ -116,9 +223,15 @@ def main():
                   % (path.name, page["page"], page["media_mm"], page["trim_mm"],
                      page["ink"]["cmyk_fill"], page["ink"]["cmyk_stroke"],
                      page["ink"]["rgb"], page["ink"]["grey"], page["raster_images"]))
+    centring, centring_problems = check_scheme_b_front_centering()
+    problems.extend(centring_problems)
+    print("scheme-b front centring: %d/%d passed; logo bbox %s mm, centre x %.4f mm; all text boxes"
+          % (centring["passed"], centring["total"], centring["logo_bbox_mm"], centring["logo_centre_x_mm"]))
+    print("  on shared axis x = %.4f mm: %s" % (centring["axis_x_mm"], centring["text_centres_x_mm"]))
     out = ROOT / "docs" / "checks" / "ac1-geometry.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"pdfs": report, "pages": sides, "problems": problems}, indent=2) + "\n",
+    out.write_text(json.dumps({"pdfs": report, "pages": sides, "scheme_b_front_centring": centring,
+                               "problems": problems}, indent=2) + "\n",
                    encoding="utf-8")
     print("pages checked:", sides, "problems:", len(problems))
     for item in problems:

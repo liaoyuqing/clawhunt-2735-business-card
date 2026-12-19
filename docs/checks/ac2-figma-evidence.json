@@ -1,0 +1,290 @@
+{
+  "schema": "clawhunt-2735-figma-evidence-check/1",
+  "command": "node tools/check_figma_evidence.mjs",
+  "scope": "figma_desktop_runtime_evidence_integrity",
+  "ok": true,
+  "passed": 50,
+  "total": 50,
+  "runRecord": {
+    "path": "docs/checks/ac2-figma-run.json",
+    "sha256": "44828390074D4737E7A46A5CA59236EAD4346C54881B9190027994501C816585"
+  },
+  "evidence": [
+    {
+      "id": "figma_local_copy",
+      "path": "figma/2735-card-components.fig",
+      "bytes": 110063,
+      "sha256": "81FCF336C3FF2CA85AE8C4123BA0F63475C8B859665E00F69BF5549AC9566A8A"
+    },
+    {
+      "id": "properties_scheme_a",
+      "path": "docs/screenshots/figma-properties-scheme-a.png",
+      "bytes": 469846,
+      "sha256": "A74C5F76DC757EC02B8E4875521EAB3445E8487438FC99ACFDABC5686B8A0F81"
+    },
+    {
+      "id": "properties_scheme_b",
+      "path": "docs/screenshots/figma-properties-scheme-b.png",
+      "bytes": 463304,
+      "sha256": "04CBA5AF4715572CD77037B024E049692C3DF87DFB2218D142065BFF2F1F8EA2"
+    },
+    {
+      "id": "figma_canvas",
+      "path": "docs/screenshots/figma-canvas.png",
+      "bytes": 433876,
+      "sha256": "6A55C2430560E29EF3F9D0F528B5E10940814FC6DB3B891DE17EDFFF91CFD366"
+    }
+  ],
+  "checks": [
+    {
+      "name": "record_schema",
+      "pass": true,
+      "detail": "clawhunt-2735-figma-run/1"
+    },
+    {
+      "name": "record_order_rework",
+      "pass": true,
+      "detail": "2735/1"
+    },
+    {
+      "name": "record_is_runtime_scope",
+      "pass": true,
+      "detail": "figma_desktop_runtime_evidence"
+    },
+    {
+      "name": "runtime_app_version_platform",
+      "pass": true,
+      "detail": "Figma Desktop / 126.12.8 / Windows"
+    },
+    {
+      "name": "runtime_method_is_import_manifest",
+      "pass": true,
+      "detail": "7 steps"
+    },
+    {
+      "name": "runtime_method_save_local_copy",
+      "pass": true,
+      "detail": "Save local copy recorded"
+    },
+    {
+      "name": "runtime_is_manual_not_mcp_or_mock",
+      "pass": true,
+      "detail": "manual in the physical Figma desktop window"
+    },
+    {
+      "name": "runtime_document_named_untitled",
+      "pass": true,
+      "detail": "Untitled"
+    },
+    {
+      "name": "manifest_live_id_and_entry",
+      "pass": true,
+      "detail": "clawhunt-2735-card-builder / code.js"
+    },
+    {
+      "name": "manifest_live_name_api_editor",
+      "pass": true,
+      "detail": "ClawHunt 2735 · 名片组件生成器"
+    },
+    {
+      "name": "plugin_live_size_and_sha256",
+      "pass": true,
+      "detail": "44938 bytes / 41AA40B24287B908"
+    },
+    {
+      "name": "runtime_guard_mentioned_in_code",
+      "pass": true,
+      "detail": "actual TEXT definitions are asserted after property registration"
+    },
+    {
+      "name": "scheme_a_15_text_properties",
+      "pass": true,
+      "detail": "{\"Side=Front\":10,\"Side=Back\":10}"
+    },
+    {
+      "name": "scheme_b_13_text_properties",
+      "pass": true,
+      "detail": "{\"Side=Front\":7,\"Side=Back\":11}"
+    },
+    {
+      "name": "both_sets_at_least_7_and_total_28",
+      "pass": true,
+      "detail": "15 + 13"
+    },
+    {
+      "name": "variant_axis_side_front_back",
+      "pass": true,
+      "detail": "Side · Front, Back | Side · Front, Back"
+    },
+    {
+      "name": "scheme_b_front_logo_axis_46mm",
+      "pass": true,
+      "detail": "[40.6,51.4]"
+    },
+    {
+      "name": "scheme_b_front_seven_text_centres_46mm",
+      "pass": true,
+      "detail": "{\"wordmark\":46,\"brand_zh\":46,\"tagline\":46,\"name_zh\":46,\"name_en\":46,\"title_zh\":46,\"dept_zh\":46}"
+    },
+    {
+      "name": "four_runtime_evidence_paths",
+      "pass": true,
+      "detail": "figma/2735-card-components.fig, docs/screenshots/figma-properties-scheme-a.png, docs/screenshots/figma-properties-scheme-b.png, docs/screenshots/figma-canvas.png"
+    },
+    {
+      "name": "declared:figma/2735-card-components.fig",
+      "pass": true,
+      "detail": "figma/2735-card-components.fig"
+    },
+    {
+      "name": "declared:docs/screenshots/figma-properties-scheme-a.png",
+      "pass": true,
+      "detail": "docs/screenshots/figma-properties-scheme-a.png"
+    },
+    {
+      "name": "declared:docs/screenshots/figma-properties-scheme-b.png",
+      "pass": true,
+      "detail": "docs/screenshots/figma-properties-scheme-b.png"
+    },
+    {
+      "name": "declared:docs/screenshots/figma-canvas.png",
+      "pass": true,
+      "detail": "docs/screenshots/figma-canvas.png"
+    },
+    {
+      "name": "bytes:figma/2735-card-components.fig",
+      "pass": true,
+      "detail": "110063 vs 110063"
+    },
+    {
+      "name": "sha256:figma/2735-card-components.fig",
+      "pass": true,
+      "detail": "81FCF336C3FF2CA85AE8C4123BA0F63475C8B859665E00F69BF5549AC9566A8A"
+    },
+    {
+      "name": "fig_is_zip",
+      "pass": true,
+      "detail": "504b0304"
+    },
+    {
+      "name": "fig_entry:canvas.fig",
+      "pass": true,
+      "detail": "97837 bytes / DD609BFDBDB888EFAA4E3E9272EC0D7F525B46589F127DB156A405E558DC9E1B"
+    },
+    {
+      "name": "fig_entry:thumbnail.png",
+      "pass": true,
+      "detail": "11169 bytes / 048DF85B0F05773211FB2BC81B007A86FD461DFFD7B4877FFFBB9F93B64DEE17"
+    },
+    {
+      "name": "fig_entry:meta.json",
+      "pass": true,
+      "detail": "339 bytes / E89845364291BF209C21454F8D1CB3811217254F9C7CB4E28B0FC6F55E3C1FFF"
+    },
+    {
+      "name": "fig_entry:meta_fields",
+      "pass": true,
+      "detail": "Untitled / 2026-12-19T09:20:48.135Z"
+    },
+    {
+      "name": "fig_entry:meta_thumbnail_400x287",
+      "pass": true,
+      "detail": "{\"width\":400,\"height\":287}"
+    },
+    {
+      "name": "zip_has_canvas_thumbnail_meta",
+      "pass": true,
+      "detail": "canvas.fig, thumbnail.png, meta.json"
+    },
+    {
+      "name": "bytes:docs/screenshots/figma-properties-scheme-a.png",
+      "pass": true,
+      "detail": "469846 vs 469846"
+    },
+    {
+      "name": "sha256:docs/screenshots/figma-properties-scheme-a.png",
+      "pass": true,
+      "detail": "A74C5F76DC757EC02B8E4875521EAB3445E8487438FC99ACFDABC5686B8A0F81"
+    },
+    {
+      "name": "png_2560x1440_rgb8:docs/screenshots/figma-properties-scheme-a.png",
+      "pass": true,
+      "detail": "{\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2}"
+    },
+    {
+      "name": "png_declared_dimensions:docs/screenshots/figma-properties-scheme-a.png",
+      "pass": true,
+      "detail": "{\"width\":2560,\"height\":1440,\"mode\":\"RGB\"}"
+    },
+    {
+      "name": "bytes:docs/screenshots/figma-properties-scheme-b.png",
+      "pass": true,
+      "detail": "463304 vs 463304"
+    },
+    {
+      "name": "sha256:docs/screenshots/figma-properties-scheme-b.png",
+      "pass": true,
+      "detail": "04CBA5AF4715572CD77037B024E049692C3DF87DFB2218D142065BFF2F1F8EA2"
+    },
+    {
+      "name": "png_2560x1440_rgb8:docs/screenshots/figma-properties-scheme-b.png",
+      "pass": true,
+      "detail": "{\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2}"
+    },
+    {
+      "name": "png_declared_dimensions:docs/screenshots/figma-properties-scheme-b.png",
+      "pass": true,
+      "detail": "{\"width\":2560,\"height\":1440,\"mode\":\"RGB\"}"
+    },
+    {
+      "name": "bytes:docs/screenshots/figma-canvas.png",
+      "pass": true,
+      "detail": "433876 vs 433876"
+    },
+    {
+      "name": "sha256:docs/screenshots/figma-canvas.png",
+      "pass": true,
+      "detail": "6A55C2430560E29EF3F9D0F528B5E10940814FC6DB3B891DE17EDFFF91CFD366"
+    },
+    {
+      "name": "png_2560x1440_rgb8:docs/screenshots/figma-canvas.png",
+      "pass": true,
+      "detail": "{\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2}"
+    },
+    {
+      "name": "png_declared_dimensions:docs/screenshots/figma-canvas.png",
+      "pass": true,
+      "detail": "{\"width\":2560,\"height\":1440,\"mode\":\"RGB\"}"
+    },
+    {
+      "name": "ocr_keys:properties_scheme_a",
+      "pass": true,
+      "detail": "15 keys"
+    },
+    {
+      "name": "ocr_properties_heading:properties_scheme_a",
+      "pass": true,
+      "detail": "名片/方案A / Properties"
+    },
+    {
+      "name": "ocr_keys:properties_scheme_b",
+      "pass": true,
+      "detail": "13 keys"
+    },
+    {
+      "name": "ocr_properties_heading:properties_scheme_b",
+      "pass": true,
+      "detail": "名片/方案B / Properties"
+    },
+    {
+      "name": "limitations_are_explicit",
+      "pass": true,
+      "detail": "6 limitation notes"
+    },
+    {
+      "name": "runtime_separate_from_static_and_smoke",
+      "pass": true,
+      "detail": "static/model and simulated smoke explicitly separated"
+    }
+  ]
+}

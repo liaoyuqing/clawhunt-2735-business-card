@@ -7,7 +7,7 @@
   {
     "kind": "doc",
     "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/docs/FIGMA-IMPORT.md",
-    "title": "Figma 本地开发插件安装、字段属性清单与取证限制（v2 返修 AC2）"
+    "title": "Figma 本地开发插件安装、字段属性清单、真实 Figma Desktop 126.12.8 运行取证方法与局限（v2 返修 AC2）"
   },
   {
     "kind": "other",
@@ -18,5 +18,30 @@
     "kind": "other",
     "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/specs/figma-component-spec.json",
     "title": "Figma 组件机器可读规格：方案 A 15 项 / 方案 B 13 项 TEXT 属性、4 个变体、默认值、坐标与字体字号"
+  },
+  {
+    "kind": "other",
+    "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/figma/2735-card-components.fig",
+    "title": "Figma Desktop 126.12.8 真实运行本地开发插件后 Save local copy 导出的 .fig 本地副本（110063 字节，本地文件仍名 Untitled）"
+  },
+  {
+    "kind": "other",
+    "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/docs/screenshots/figma-properties-scheme-a.png",
+    "title": "Figma 物理桌面截图：选中方案 A 组件集，右侧 Properties 面板可见 15 个 TEXT 文字属性（2560×1440）"
+  },
+  {
+    "kind": "other",
+    "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/docs/screenshots/figma-properties-scheme-b.png",
+    "title": "Figma 物理桌面截图：选中方案 B 组件集，右侧 Properties 面板可见 13 个 TEXT 文字属性（2560×1440，居中修复后版本）"
+  },
+  {
+    "kind": "other",
+    "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/docs/screenshots/figma-canvas.png",
+    "title": "Figma 物理桌面截图：画布同时查看方案 A/B 两组名片组件（2560×1440）"
+  },
+  {
+    "kind": "other",
+    "url": "https://github.com/liaoyuqing/clawhunt-2735-business-card/blob/main/docs/checks/ac2-figma-run.json",
+    "title": "Figma 真实运行记录：方法、版本、manifest id、code.js SHA-256、实际 TEXT 属性数依据、四件证据大小与 SHA-256、OCR 观察与局限"
   }
 ]

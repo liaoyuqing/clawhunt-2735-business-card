@@ -3,16 +3,16 @@
   <rect id="bleed" x="0" y="0" width="266.46" height="164.41" fill="#FFFFFF"/>
   <g id="artwork">
     <rect id="shape-01" x="17.01" y="17.01" width="232.44" height="130.39" rx="0" fill="none" stroke="#BFB4A6" stroke-width="0.99"/>
-    <rect id="shape-02" x="106.58" y="25.51" width="30.61" height="30.61" rx="2.55" fill="none" stroke="#B08A3E" stroke-width="2.55"/>
-    <polyline id="shape-03" points="114.54,34.08 114.54,46.94 129.24,46.94" fill="none" stroke="#16332F" stroke-width="1.56" stroke-linejoin="round"/>
-    <circle id="shape-04" cx="114.54" cy="34.08" r="2.3" fill="#B08A3E"/>
-    <circle id="shape-05" cx="129.24" cy="46.94" r="2.3" fill="#16332F"/>
-    <circle id="shape-06" cx="129.24" cy="34.08" r="1.68" fill="#5E7671"/>
+    <rect id="shape-02" x="115.09" y="25.51" width="30.61" height="30.61" rx="2.55" fill="none" stroke="#B08A3E" stroke-width="2.55"/>
+    <polyline id="shape-03" points="123.05,34.08 123.05,46.94 137.74,46.94" fill="none" stroke="#16332F" stroke-width="1.56" stroke-linejoin="round"/>
+    <circle id="shape-04" cx="123.05" cy="34.08" r="2.3" fill="#B08A3E"/>
+    <circle id="shape-05" cx="137.74" cy="46.94" r="2.3" fill="#16332F"/>
+    <circle id="shape-06" cx="137.74" cy="34.08" r="1.68" fill="#5E7671"/>
   </g>
   <g id="texts">
-    <text id="field-wordmark" data-field="wordmark" x="121.89" y="63.46" font-family="Noto Sans, Arial, Helvetica, sans-serif" font-size="6.4pt" letter-spacing="0pt" fill="#16332F" text-anchor="middle" data-max-chars="16" data-min-pt="6.4" data-max-lines="1">MEMBER SPACE</text>
-    <text id="field-brand_zh" data-field="brand_zh" x="121.89" y="73.1" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="6.4pt" letter-spacing="0pt" fill="#5E7671" text-anchor="middle" data-max-chars="8" data-min-pt="6.0" data-max-lines="1">会员空间</text>
-    <text id="field-tagline" data-field="tagline" x="121.89" y="83.13" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="6.2pt" letter-spacing="0pt" fill="#5E7671" text-anchor="middle" data-max-chars="30" data-min-pt="6.0" data-max-lines="1">连接产业资源</text>
+    <text id="field-wordmark" data-field="wordmark" x="130.39" y="63.46" font-family="Noto Sans, Arial, Helvetica, sans-serif" font-size="6.4pt" letter-spacing="0pt" fill="#16332F" text-anchor="middle" data-max-chars="16" data-min-pt="6.4" data-max-lines="1">MEMBER SPACE</text>
+    <text id="field-brand_zh" data-field="brand_zh" x="130.39" y="73.1" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="6.4pt" letter-spacing="0pt" fill="#5E7671" text-anchor="middle" data-max-chars="8" data-min-pt="6.0" data-max-lines="1">会员空间</text>
+    <text id="field-tagline" data-field="tagline" x="130.39" y="83.13" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="6.2pt" letter-spacing="0pt" fill="#5E7671" text-anchor="middle" data-max-chars="30" data-min-pt="6.0" data-max-lines="1">连接产业资源</text>
     <text id="field-name_zh" data-field="name_zh" x="130.39" y="105.04" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="15pt" letter-spacing="0pt" fill="#16332F" text-anchor="middle" data-max-chars="4" data-min-pt="10.0" data-max-lines="1">欧阳若溪</text>
     <text id="field-name_en" data-field="name_en" x="130.39" y="118.76" font-family="Noto Sans, Arial, Helvetica, sans-serif" font-size="11.9pt" letter-spacing="0.2pt" fill="#5E7671" text-anchor="middle" data-max-chars="24" data-min-pt="10.8" data-max-lines="2">Ruoxi Ouyang</text>
     <text id="field-title_zh" data-field="title_zh" x="130.39" y="131.55" font-family="Noto Sans SC, Source Han Sans CN, Microsoft YaHei, sans-serif" font-size="8.4pt" letter-spacing="0.2pt" fill="#16332F" text-anchor="middle" data-max-chars="48" data-min-pt="6.0" data-max-lines="2">招商运营 高级经理</text>

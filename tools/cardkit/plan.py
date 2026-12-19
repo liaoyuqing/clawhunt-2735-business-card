@@ -106,11 +106,13 @@ def scheme_a_back(values):
 
 def scheme_b_front(values):
     """Front of scheme B: the large horizontal lockup with the name block underneath."""
-    shapes = [_rect(SAFE_RECT, stroke="rule", width=0.35)] + logo_mark(37.6, 38.2, 10.8)
+    # The whole front is centred on the safe area (x = 46.0 mm): the logo, the
+    # three-line brand lockup and the four-line identity block share one axis.
+    shapes = [_rect(SAFE_RECT, stroke="rule", width=0.35)] + logo_mark(40.6, 38.2, 10.8)
     texts = [
-        _text("wordmark", (18.0, 34.2, 68.0, 37.6), align="center"),
-        _text("brand_zh", (22.0, 31.0, 64.0, 34.2), align="center", color="ink_soft"),
-        _text("tagline", (18.0, 27.8, 68.0, 30.6), align="center", color="ink_soft"),
+        _text("wordmark", (21.0, 34.2, 71.0, 37.6), align="center"),
+        _text("brand_zh", (25.0, 31.0, 67.0, 34.2), align="center", color="ink_soft"),
+        _text("tagline", (21.0, 27.8, 71.0, 30.6), align="center", color="ink_soft"),
         _text("name_zh", (6.8, 20.4, 85.2, 25.6), align="center"),
         _text("name_en", (6.8, 14.4, 85.2, 19.8), align="center", color="ink_soft"),
         _text("title_zh", (6.8, 10.4, 85.2, 14.2), align="center"),

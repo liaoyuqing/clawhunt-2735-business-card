@@ -93,7 +93,7 @@
     "pdf_version": "PDF 1.4",
     "colorspace": "DeviceCMYK",
     "resolution_dpi": 300,
-    "bytes": 60883
+    "bytes": 60886
   },
   {
     "file": "stress-scheme-a.pdf",
@@ -141,6 +141,6 @@
     "pdf_version": "PDF 1.4",
     "colorspace": "DeviceCMYK",
     "resolution_dpi": 300,
-    "bytes": 65991
+    "bytes": 66001
   }
 ]

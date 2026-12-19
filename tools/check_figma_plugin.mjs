@@ -129,7 +129,7 @@ const total = checks.length;
 const failed = checks.filter((c) => !c.pass);
 const evidence = {
   schema: "clawhunt-2735-figma-plugin-check/1",
-  scope: "static_and_pure_model_only; Figma runtime, property-panel screenshot and local .fig export were NOT obtained in this environment",
+  scope: "static_and_pure_model_only; Figma Desktop runtime evidence is recorded separately in docs/checks/ac2-figma-run.json and checked by tools/check_figma_evidence.mjs",
   command: "node tools/check_figma_plugin.mjs",
   ok: failed.length === 0, passed, total,
   modelValidation: { passed: validation.passed, total: validation.total },

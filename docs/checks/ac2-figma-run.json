@@ -1,0 +1,236 @@
+{
+  "schema": "clawhunt-2735-figma-run/1",
+  "order": 2735,
+  "rework": 1,
+  "scope": "figma_desktop_runtime_evidence",
+  "recorded_on": "2026-12-19",
+  "run": {
+    "application": "Figma Desktop",
+    "version": "126.12.8",
+    "platform": "Windows",
+    "document_name": "Untitled",
+    "document_kind": "new blank local file (not a cloud link)",
+    "reported_window_local": "2026-12-19 17:14–17:22 (UTC+08:00; minute precision, main session)",
+    "method": [
+      "New blank local file in Figma Desktop",
+      "Plugins → Development → Import plugin from manifest… → selected figma/plugin/manifest.json",
+      "Ran ClawHunt 2735 · 名片组件生成器",
+      "Manually selected the scheme A component set and viewed the right sidebar Properties panel for figma-properties-scheme-a.png",
+      "Manually selected the scheme B component set and viewed the right sidebar Properties panel for figma-properties-scheme-b.png",
+      "Clicked Fit to show both component sets together for figma-canvas.png",
+      "Used Save local copy to export figma/2735-card-components.fig"
+    ],
+    "ui_actions": "manual in the physical Figma desktop window",
+    "not_used": [
+      "Figma MCP",
+      "Figma REST API",
+      "browser automation",
+      "mock UI",
+      "hand-made .fig"
+    ],
+    "geometry_revision": "scheme B front centred on the safe-area axis x=46.0 mm; runtime assertions passed"
+  },
+  "manifest": {
+    "path": "figma/plugin/manifest.json",
+    "id": "clawhunt-2735-card-builder",
+    "name": "ClawHunt 2735 · 名片组件生成器",
+    "api": "1.0.0",
+    "main": "code.js",
+    "editorType": [
+      "figma"
+    ],
+    "networkAccess": "not declared (plugin uses no network)",
+    "ui": "no UI iframe"
+  },
+  "plugin": {
+    "path": "figma/plugin/code.js",
+    "bytes": 44938,
+    "sha256": "41AA40B24287B9080B53B2E40B204980F5FAB3A72A7F186B30891322369C5148",
+    "runtime_guard": "after addComponentProperty loops, actual TEXT entries in componentPropertyDefinitions were asserted to equal each set plan count"
+  },
+  "result": {
+    "scheme_a": {
+      "component_set": "名片 / 方案 A",
+      "text_properties": 15,
+      "variant_bindings": {
+        "Side=Front": 10,
+        "Side=Back": 10
+      },
+      "ocr_observed_title": "名片/方案A",
+      "ocr_observed_heading": "Properties",
+      "ocr_observed_variant_axis": "Side · Front, Back"
+    },
+    "scheme_b": {
+      "component_set": "名片 / 方案 B",
+      "text_properties": 13,
+      "variant_bindings": {
+        "Side=Front": 7,
+        "Side=Back": 11
+      },
+      "ocr_observed_title": "名片/方案B",
+      "ocr_observed_heading": "Properties",
+      "ocr_observed_variant_axis": "Side · Front, Back"
+    },
+    "total_text_properties": 28,
+    "count_basis": "runtime guard passed; screenshot OCR additionally read the 15 A property labels and 13 B property labels listed below",
+    "scheme_b_front_centering": {
+      "shared_axis_x_mm": 46,
+      "logo_bbox_x_mm": [
+        40.6,
+        51.4
+      ],
+      "text_centres_x_mm": {
+        "wordmark": 46,
+        "brand_zh": 46,
+        "tagline": 46,
+        "name_zh": 46,
+        "name_en": 46,
+        "title_zh": 46,
+        "dept_zh": 46
+      },
+      "ui_ocr_observation": "after the fix the left edges read MEMBER SPACE x=846 px and 林知远 x=850 px in the canvas screenshot (the old geometry was 886 px vs 907 px)"
+    }
+  },
+  "evidence": [
+    {
+      "id": "figma_local_copy",
+      "path": "figma/2735-card-components.fig",
+      "media_type": "application/octet-stream",
+      "bytes": 110063,
+      "sha256": "81FCF336C3FF2CA85AE8C4123BA0F63475C8B859665E00F69BF5549AC9566A8A",
+      "zip_entries": [
+        {
+          "name": "canvas.fig",
+          "bytes": 97837,
+          "sha256": "dd609bfdbdb888efaa4e3e9272ec0d7f525b46589f127db156a405e558dc9e1b"
+        },
+        {
+          "name": "thumbnail.png",
+          "bytes": 11169,
+          "sha256": "048df85b0f05773211fb2bc81b007a86fd461dffd7b4877fffbb9f93b64dee17"
+        },
+        {
+          "name": "meta.json",
+          "bytes": 339,
+          "sha256": "e89845364291bf209c21454f8d1cb3811217254f9c7cb4e28b0fc6f55e3c1fff"
+        }
+      ],
+      "figma_meta": {
+        "file_name": "Untitled",
+        "exported_at": "2026-12-19T09:20:48.135Z",
+        "thumbnail_size_px": [
+          400,
+          287
+        ],
+        "render_coordinates_px": {
+          "x": 72,
+          "y": 120,
+          "width": 766.552001953125,
+          "height": 550.426025390625
+        }
+      },
+      "provenance": "Save local copy from Figma Desktop; exported_at decodes to 2026-12-19 17:20:48 UTC+08:00"
+    },
+    {
+      "id": "properties_scheme_a",
+      "path": "docs/screenshots/figma-properties-scheme-a.png",
+      "media_type": "image/png",
+      "bytes": 469846,
+      "sha256": "A74C5F76DC757EC02B8E4875521EAB3445E8487438FC99ACFDABC5686B8A0F81",
+      "png": {
+        "width": 2560,
+        "height": 1440,
+        "mode": "RGB"
+      },
+      "ocr": {
+        "selected_set": "名片/方案A",
+        "properties_heading": "Properties",
+        "variant_axis": "Side · Front, Back",
+        "observed_text_property_keys": [
+          "wordmark",
+          "brand_zh",
+          "name_zh",
+          "title_zh",
+          "dept_zh",
+          "mobile",
+          "landline",
+          "email",
+          "address_zh",
+          "tagline",
+          "name_en",
+          "title_en",
+          "dept_en",
+          "address_en",
+          "date_line"
+        ],
+        "observed_key_count": 15,
+        "taskbar_clock_local": "16:59"
+      },
+      "provenance": "physical Figma desktop window screenshot, selected scheme A set"
+    },
+    {
+      "id": "properties_scheme_b",
+      "path": "docs/screenshots/figma-properties-scheme-b.png",
+      "media_type": "image/png",
+      "bytes": 463304,
+      "sha256": "04CBA5AF4715572CD77037B024E049692C3DF87DFB2218D142065BFF2F1F8EA2",
+      "png": {
+        "width": 2560,
+        "height": 1440,
+        "mode": "RGB"
+      },
+      "ocr": {
+        "selected_set": "名片/方案B",
+        "properties_heading": "Properties",
+        "variant_axis": "Side · Front, Back",
+        "observed_text_property_keys": [
+          "wordmark",
+          "brand_zh",
+          "tagline",
+          "name_zh",
+          "name_en",
+          "title_zh",
+          "dept_zh",
+          "title_en",
+          "dept_en",
+          "email",
+          "address_zh",
+          "mobile",
+          "landline"
+        ],
+        "observed_key_count": 13,
+        "taskbar_clock_local": "17:19",
+        "set_description_observed": "方案B：正面居中大字号组合；背面中英文双栏信息。"
+      },
+      "provenance": "physical Figma desktop window screenshot after the centring fix, selected scheme B set"
+    },
+    {
+      "id": "figma_canvas",
+      "path": "docs/screenshots/figma-canvas.png",
+      "media_type": "image/png",
+      "bytes": 433876,
+      "sha256": "6A55C2430560E29EF3F9D0F528B5E10940814FC6DB3B891DE17EDFFF91CFD366",
+      "png": {
+        "width": 2560,
+        "height": 1440,
+        "mode": "RGB"
+      },
+      "ocr": {
+        "right_panel_title": "名片/方案A",
+        "side": "Front",
+        "dimensions": "W 355.28, H 219.21",
+        "taskbar_clock_local": "16:59",
+        "both_sets_visible": "full-frame visual inspection: 名片/方案 A and 名片/方案 B appear together at Fit zoom"
+      },
+      "provenance": "physical Figma desktop window screenshot at Fit zoom; right sidebar shows the selected A front variant"
+    }
+  ],
+  "limitations": [
+    "No Figma cloud URL: the plugin ran in a new local Untitled file, so there is no share link to cite; the local .fig export and physical screenshots are the evidence.",
+    "The .fig metadata file_name is still Untitled; it was not renamed in Figma before Save local copy.",
+    "The run was manual UI in Figma Desktop, not generated through MCP, REST, browser scripting or a mock UI.",
+    "Runtime guards establish the TEXT counts 15/13; OCR is a secondary reading of the screenshots and does not replace the Figma runtime.",
+    "The editable text properties are fixed-size text boxes with maximum line count and ending truncation; long copy does not auto-shrink inside Figma, and screen colors approximate the DeviceCMYK print PDF.",
+    "The static/model check (128/128) and simulated API smoke (47/47) remain separate from this runtime record; the smoke explicitly is not Figma."
+  ]
+}

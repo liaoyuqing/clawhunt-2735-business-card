@@ -242,5 +242,88 @@
     ]
   },
   "pages": 12,
+  "scheme_b_front_centring": {
+    "axis_x_mm": 46.0,
+    "logo_bbox_mm": [
+      40.6,
+      38.2,
+      51.4,
+      49.0
+    ],
+    "logo_centre_x_mm": 46.0,
+    "text_centres_x_mm": {
+      "wordmark": 46.0,
+      "brand_zh": 46.0,
+      "tagline": 46.0,
+      "name_zh": 46.0,
+      "name_en": 46.0,
+      "title_zh": 46.0,
+      "dept_zh": 46.0
+    },
+    "passed": 12,
+    "total": 12,
+    "checks": [
+      {
+        "name": "logo_mark_centre_x_46",
+        "ok": true,
+        "detail": "centre 46.0000 mm, bbox [40.6, 38.2, 51.4, 49.0] mm"
+      },
+      {
+        "name": "logo_mark_bbox_and_size_unchanged",
+        "ok": true,
+        "detail": "bbox [40.6, 38.2, 51.4, 49.0] mm, expected [40.6, 38.2, 51.4, 49.0] mm"
+      },
+      {
+        "name": "wordmark_box_recentred_only",
+        "ok": true,
+        "detail": "box [21.0, 34.2, 71.0, 37.6] mm, expected [21.0, 34.2, 71.0, 37.6] mm (original y/height kept)"
+      },
+      {
+        "name": "brand_zh_box_recentred_only",
+        "ok": true,
+        "detail": "box [25.0, 31.0, 67.0, 34.2] mm, expected [25.0, 31.0, 67.0, 34.2] mm (original y/height kept)"
+      },
+      {
+        "name": "tagline_box_recentred_only",
+        "ok": true,
+        "detail": "box [21.0, 27.8, 71.0, 30.6] mm, expected [21.0, 27.8, 71.0, 30.6] mm (original y/height kept)"
+      },
+      {
+        "name": "name_zh_box_unchanged",
+        "ok": true,
+        "detail": "box [6.8, 20.4, 85.2, 25.6] mm, expected [6.8, 20.4, 85.2, 25.6] mm"
+      },
+      {
+        "name": "name_en_box_unchanged",
+        "ok": true,
+        "detail": "box [6.8, 14.4, 85.2, 19.8] mm, expected [6.8, 14.4, 85.2, 19.8] mm"
+      },
+      {
+        "name": "title_zh_box_unchanged",
+        "ok": true,
+        "detail": "box [6.8, 10.4, 85.2, 14.2] mm, expected [6.8, 10.4, 85.2, 14.2] mm"
+      },
+      {
+        "name": "dept_zh_box_unchanged",
+        "ok": true,
+        "detail": "box [6.8, 6.3, 85.2, 10.0] mm, expected [6.8, 6.3, 85.2, 10.0] mm"
+      },
+      {
+        "name": "top_three_text_centres_x_46",
+        "ok": true,
+        "detail": "wordmark=46.0000, brand_zh=46.0000, tagline=46.0000 mm"
+      },
+      {
+        "name": "body_four_text_centres_x_46",
+        "ok": true,
+        "detail": "name_zh=46.0000, name_en=46.0000, title_zh=46.0000, dept_zh=46.0000 mm"
+      },
+      {
+        "name": "logo_and_all_seven_text_boxes_share_axis",
+        "ok": true,
+        "detail": "logo=46.0000; text centres=[46.0, 46.0, 46.0, 46.0, 46.0, 46.0, 46.0] mm"
+      }
+    ]
+  },
   "problems": []
 }

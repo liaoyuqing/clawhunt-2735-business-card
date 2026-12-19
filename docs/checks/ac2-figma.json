@@ -1,6 +1,6 @@
 {
   "schema": "clawhunt-2735-figma-plugin-check/1",
-  "scope": "static_and_pure_model_only; Figma runtime, property-panel screenshot and local .fig export were NOT obtained in this environment",
+  "scope": "static_and_pure_model_only; Figma Desktop runtime evidence is recorded separately in docs/checks/ac2-figma-run.json and checked by tools/check_figma_evidence.mjs",
   "command": "node tools/check_figma_plugin.mjs",
   "ok": true,
   "passed": 128,
@@ -198,8 +198,8 @@
     }
   ],
   "artifactFingerprints": {
-    "specs/figma-component-spec.json": "sha256:724209b4bd2299fa",
-    "figma/plugin/code.js": "sha256:23ff63787c69c246",
+    "specs/figma-component-spec.json": "sha256:29e7c72dadb1680c",
+    "figma/plugin/code.js": "sha256:41aa40b24287b908",
     "figma/plugin/manifest.json": "sha256:ee2da016a641e418"
   },
   "checks": [
