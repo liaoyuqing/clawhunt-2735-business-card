@@ -23,7 +23,9 @@ for (let i = 0; i < args.length; i += 1) {
 
 const checks = [];
 function add(name, pass, detail) { checks.push({ name, pass: !!pass, detail: detail === undefined ? "" : detail }); }
-const read = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8");
+// Normalise CRLF (Windows git checkout) to LF so the bundle/model text comparison and
+// artifact fingerprints are identical regardless of core.autocrlf.
+const read = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8").replace(/\r\n/g, "\n");
 const sha256 = (buf) => crypto.createHash("sha256").update(buf).digest("hex");
 const near = (a, b, eps = 0.01) => Math.abs(a - b) <= eps;
 
